@@ -1,29 +1,339 @@
-const translations={"en":{"skip":"Skip to content","navFeatures":"Features","navHow":"Get started","navChanges":"Changelog","install":"Add to Chrome","heroTitle":"Floats, storage<br>and trade-ups.","heroText":"Check floats on the Steam Market, compare prices on your inventory tiles and find trade-ups among the items you own.","seeStorage":"Explore Storage","releaseStatus":"Version 1.13.0 prepared for Chrome Web Store review. See inventory prices and stacks, and switch tabs during a transfer.","featuresTitle":"The tools, without the clutter.","featuresText":"Open a topic for the details.","marketTitle":"Know what you’re looking at.","marketText":"Float, Paint Seed and rare-pattern tiers help you compare listings. Filter the page and copy exact values without opening each item in the game.","marketPoint1":"Support for Steam’s new grouped market pages","marketPoint2":"Native float and seed details stay in one place","marketPoint3":"Built-in and custom pattern tiers","storageTitle":"Move a group.<br>Keep the collection in order.","storageText":"Open your inventory and Storage Units side by side. Select cases, skins or stickers together and choose where they go.","storagePoint1":"Sign in by QR or with your Steam account name and password","storagePoint2":"Deposit and withdraw, with a confirmation before starting","storagePoint3":"Search Storage Units by name or ID and check free capacity","floatTitle":"Choose the float range.<br>Select the matching items.","floatText":"Find low-float skins, pick the first N items or select a range with Shift. Group by type, name or wear and sort each list independently.","floatExtra":"A filter can hide items without clearing your selection. The workspace shows when selected items are outside the current filter.","shareTitle":"The item image,<br>ready to share.","shareText":"Export a PNG with float, seed and the available price. Supported Steam listings use their existing gallery image, matched to the exact listing.","shareExtra":"Copy the card or download it. If an image cannot be loaded, you get a retry option.","chartsTitle":"Charts and estimates","chartsText":"Technical indicators, price scenarios, buy-order estimates and Steam fee calculations. A basis for comparison, not a promise of returns.","pricesTitle":"Shared USD estimates","pricesText":"Load the public CSFloat lowest-listing feed once to price matching copies. See source time, priced-item coverage and approximate net totals. USD cache refreshes after 15 minutes; old snapshots are excluded from profitable-craft search.","alertsTitle":"Alerts and item details","alertsText":"Float alerts, sticker wear, charm patterns and configurable highlights keep relevant information close to the listing.","settingsTitle":"A workspace that fits","settingsText":"Dark, light or automatic theme, compact rows, image and ID controls. Scanner supports ten languages; Storage supports English and Russian.","howTitle":"Start on the market.<br>Connect Storage when you need it.","howText":"Market scanning and Storage sign-in are separate. You can browse supported Steam pages without connecting the Storage workspace.","marketStart":"For Steam Market","stepInstall":"Install from the Chrome Web Store.","stepBrowse":"Open a CS2 listing or your Steam inventory.","stepInspect":"Use float filters, pattern tiers and the item tools.","storageStart":"For CS2 Storage Units","stepClose":"Close CS2 and open Storage from the extension.","stepQr":"Sign in to Steam and complete Steam Guard if requested.","stepMove":"Choose a Storage Unit, select items and review the transfer.","storageNote":"Keep the management tab open during transfers. A Storage Unit must already be in your inventory.","privacyTitle":"Direct to Valve.<br>Clear about the data.","privacyText":"Storage authentication and item commands connect directly to Valve. There is no developer authentication backend.","readPrivacy":"Read the privacy policy","privacyToken":"Optional remembered sign-in","privacyTokenText":"Remember sign-in encrypts the session tokens and account name in this Chrome profile. Sign out clears the saved record.","privacyLocal":"Settings stay local","privacyLocalText":"View preferences and public price caches are saved on your device.","privacyNetwork":"Network access is part of the workflow","privacyNetworkText":"Valve services, Steam images, optional public price sources and the extension-user-count check make external requests.","readChanges":"See the release notes","ctaTitle":"Your market tools.<br>Your collection.","ctaText":"Explore the Market tools and inventory workspace. Install or update through the Chrome Web Store.","privacyLink":"Privacy","contact":"Contact","independent":"Independent project. Not affiliated with Valve or Steam.","policyTitle":"Privacy policy","policyLead":"How CS2 Float Scanner uses data for market scanning and Storage Unit management.","updated":"Updated 19 November 2026 · version 1.13.0","changesTitle":"What’s new in 1.13.0","navHome":"Home","versionOverview":"New in 1.13.0","overviewQr":"QR or password sign-in with Steam Guard","overviewBulk":"Bulk selection and transfers","overviewTotals":"Inventory and Storage value totals","totalsTitle":"See how much you’ve priced.","totalsText":"Inventory, Storage Unit and account totals use the prices you have already loaded. Loading another item type updates the sums automatically.","totalsExtra":"Priced 100 / 200 means only those 100 items are included. The account total includes your inventory and verified contents of Storage Units you have opened. Filters and selection do not change the totals.","navCommunity":"Community","communityTitle":"Stay in touch.","communityText":"Updates in the channel. Questions and ideas in the chat.","communityChannel":"Telegram channel","communityChannelText":"News and new releases","communityChat":"Community chat","communityChatText":"Questions, bugs and suggestions","metaDescription":"View CSFloat or Skinport prices on Steam inventory tiles, compare stacked copies, and transfer items between CS2 Storage Units while using another tab.","compactMarket":"Market and rare patterns","compactMarketText":"Inspect float, seed, stickers and charms. See Doppler and Gamma Doppler phases, Fade percentages for supported models, and known rare-pattern tiers. Sort and filter listings on the classic or new Steam Market, including SIH layouts, and export a PNG of an exact listing.","compactStorage":"Storage and bulk transfers","compactStorageText":"Move selected items into, out of or between Storage Units. After you confirm a transfer you can switch tabs. Keep the Storage tab open to receive confirmations. You can also rename units or buy a new one with separate payment confirmation. Items listed for sale are marked and excluded from transfers and crafting.","compactCharts":"Charts and market analysis","compactChartsText":"See Steam bids, asks, spreads and sales volume, with support and resistance zones. Switch between price and volume, RSI and MACD, and forecast views. Unusual sale prices are marked on the chart and excluded from indicators and forecasts. Weekly activity compares two seven-day periods.","compactSettings":"Your display and workflow","compactSettingsText":"Themes, float precision, compact rows, item images and filters. Streamer mode hides account identity, IDs and amounts while Storage Unit names stay visible. Scanner has ten languages; Storage and crafting use English or Russian.","compactStart":"How to start","compactStartText":"Open a CS2 listing or inventory after installing the extension. To manage Storage Units, close CS2 and sign in by QR or with your Steam account name and password. Complete Steam Guard if requested. Choose Remember sign-in to reopen a valid session after Chrome restarts.","compactPrivacy":"Storage sign-in connects directly to Valve. Inventory prices are matched locally using public CSFloat and Skinport catalogues.","demoMarket":"Market","demoStorage":"Storage","demoFilter":"Float ≤ 0.07","demoFound":"Matching: {n} / 4","demoLoad":"Add sample price","demoReset":"Reset","demoBefore":"Before fees","demoAfter":"After fees","demoCoverage":"Priced: {n} / 200 items","demoHint":"Illustrative data. Prices are examples.","demoQuantity":"100 items","demoStorageHelp":"Example USD quotes · 2% fee, rounded up per item.","demoModes":"Try the features","demoMarketLabel":"Example float filtering","demoStorageLabel":"Example known-price totals","compactAccount":"Account search and USD valuation","compactAccountText":"Search by market name, wear, collection, float, pattern or ID across your inventory and verified Storage Units. Choose CSFloat or Skinport USD estimates, or separate Steam quotes. Coverage shows which items contributed to each total.","compactCraft":"Trade-ups and profit search","compactCraftText":"Build 10-skin or 5-Covert contracts from eligible items of matching rarity and StatTrak mode. Compare outcome odds, predicted float and wear, cost, expected value, ROI and profit chance after fees. Search owned items for the best found combinations. Craft only after a separate consumption confirmation; estimates never guarantee profit.","compactRadar":"Market Radar","compactRadarText":"Track exact Steam Market variants with entry targets and prices in USD or UAH. Compare the lowest ask, sales over 7 and 30 days, and changes in active Steam listings. Refresh on demand from an open Market tab.","compactCollection":"CSV exports and trade reminders","compactCollectionText":"Export inventory, Storage Units or selected items to Excel-compatible CSV. Choose individual items or grouped market variants and see how much of the account was read. See known trade-lock or trade-protection deadlines and set reminders from the Storage workspace.","homeTitle":"CS2 Float Scanner 1.13.0 — Steam inventory prices and stacks","compactInventory":"Steam inventory prices and stacks","compactInventoryText":"Choose Grid or Stacks above your Steam inventory. Open a stack to compare copies of the same market variant. Choose CSFloat or Skinport for the USD price on every tile and the unit price on each stack. Sorting is optional and has its own price source. SIH’s existing groups are supported."},"ru":{"skip":"К содержимому","navFeatures":"Возможности","navHow":"Как начать","navChanges":"Изменения","install":"Добавить в Chrome","heroTitle":"Float, хранилища<br>и крафты.","heroText":"Проверяйте float лотов на торговой площадке Steam, сравнивайте цены прямо в инвентаре и находите крафты из своих предметов.","seeStorage":"Посмотреть хранилища","releaseStatus":"Версия 1.13.0 подготовлена для проверки в Chrome Web Store. В ней появились цены на ячейках, стопки и перенос при переключении вкладок.","featuresTitle":"Инструменты без лишнего.","featuresText":"Раскройте нужный раздел.","marketTitle":"Смотрите, что покупаете.","marketText":"Float, Paint Seed и уровни редких паттернов помогают сравнивать предложения. Фильтруйте страницу и копируйте точные значения без запуска игры.","marketPoint1":"Поддержка новых групповых страниц Steam Market","marketPoint2":"Float и seed от Steam остаются в одном месте","marketPoint3":"Встроенные и собственные уровни паттернов","storageTitle":"Выберите группу.<br>Переместите её целиком.","storageText":"Инвентарь и содержимое хранилища рядом. Выбирайте кейсы, скины или наклейки группой и указывайте, куда их перенести.","storagePoint1":"Вход по QR или по логину и паролю Steam","storagePoint2":"Перенос в обе стороны с проверкой перед запуском","storagePoint3":"Поиск хранилищ по названию и ID, проверка свободного места","floatTitle":"Задайте диапазон float.<br>Выберите подходящие предметы.","floatText":"Находите скины с низким float, выбирайте первые N предметов или диапазон через Shift. Группируйте по типу, названию или износу и сортируйте оба списка независимо.","floatExtra":"Фильтр может скрыть предметы, сохранив ваш выбор. Интерфейс показывает, когда выбранные предметы находятся вне текущего фильтра.","shareTitle":"Изображение предмета,<br>которым удобно поделиться.","shareText":"Экспортируйте PNG с float, seed и доступной ценой. На поддерживаемых страницах используется готовое изображение из галереи конкретного предложения Steam.","shareExtra":"Скопируйте карточку или скачайте её. Если изображение не загрузится, можно повторить попытку.","chartsTitle":"Графики и оценки","chartsText":"Технические индикаторы, ценовые сценарии, оценка заявок и расчёт комиссии Steam. Основа для сравнения, без обещаний доходности.","pricesTitle":"Общая оценка USD","pricesText":"Общий прайс минимальных предложений CSFloat оценивает все совпадающие копии. Видны дата снимка, покрытие и примерные суммы после комиссии. Кэш обновляется через 15 минут; устаревшие снимки не участвуют в поиске выгодных крафтов.","alertsTitle":"Уведомления и детали","alertsText":"Уведомления о float, износ наклеек, паттерны брелоков и настраиваемая подсветка — рядом с предложением.","settingsTitle":"Удобный вам вид","settingsText":"Тёмная, светлая и автоматическая темы, компактные строки, изображения и ID. У Scanner десять языков, у хранилищ — русский и английский.","howTitle":"Начните с рынка.<br>Подключите хранилища, когда нужно.","howText":"Сканирование рынка и вход в хранилища разделены. Поддерживаемые страницы Steam можно изучать без подключения модуля хранилищ.","marketStart":"Для торговой площадки","stepInstall":"Установите расширение из Chrome Web Store.","stepBrowse":"Откройте предмет CS2 на рынке или свой инвентарь Steam.","stepInspect":"Используйте float-фильтры, уровни паттернов и инструменты предмета.","storageStart":"Для хранилищ CS2","stepClose":"Закройте CS2 и откройте хранилища из расширения.","stepQr":"Войдите в Steam и пройдите проверку Steam Guard, если она потребуется.","stepMove":"Выберите хранилище и предметы, проверьте состав переноса.","storageNote":"Во время переноса оставляйте вкладку управления открытой. Хранилище должно уже находиться в вашем инвентаре.","privacyTitle":"Напрямую к Valve.<br>Понятно о данных.","privacyText":"Вход в хранилища и команды предметов идут напрямую к Valve. Сервера авторизации у разработчика нет.","readPrivacy":"Прочитать политику конфиденциальности","privacyToken":"Сохранение входа по желанию","privacyTokenText":"«Запомнить вход» сохраняет зашифрованные токены сессии и имя аккаунта в этом профиле Chrome. Кнопка «Выйти» удаляет сохранённый вход.","privacyLocal":"Настройки хранятся локально","privacyLocalText":"Параметры отображения и кэш публичных цен сохраняются на вашем устройстве.","privacyNetwork":"Для работы нужна сеть","privacyNetworkText":"Сервисы Valve, изображения Steam, дополнительные публичные источники цен и проверка общего числа пользователей расширения делают внешние запросы.","readChanges":"Открыть историю изменений","ctaTitle":"Ваши инструменты рынка.<br>Ваша коллекция.","ctaText":"Откройте инструменты рынка и инвентаря. Установка и обновление доступны через Chrome Web Store.","privacyLink":"Конфиденциальность","contact":"Связаться","independent":"Независимый проект. Не связан с Valve или Steam.","policyTitle":"Конфиденциальность","policyLead":"Как CS2 Float Scanner использует данные при сканировании рынка и работе с хранилищами.","updated":"Обновлено 19 ноября 2026 · версия 1.13.0","changesTitle":"Что нового в 1.13.0","navHome":"Главная","versionOverview":"Новое в 1.13.0","overviewQr":"Вход по QR или паролю со Steam Guard","overviewBulk":"Массовый выбор и переносы","overviewTotals":"Стоимость инвентаря и хранилищ","totalsTitle":"Знайте, какая часть коллекции оценена.","totalsText":"Суммы инвентаря, хранилища и аккаунта используют уже загруженные цены. Узнали цену следующего типа предметов — итоги автоматически пересчитались.","totalsExtra":"«Учтено: 100 / 200» означает, что в сумму вошли только эти 100 предметов. Общий итог включает инвентарь и проверенное содержимое уже открытых хранилищ. Фильтры и выделение не меняют сумму.","navCommunity":"Сообщество","communityTitle":"На связи.","communityText":"Новости — в канале. Вопросы и идеи — в чате.","communityChannel":"Telegram-канал","communityChannelText":"Новости и новые версии","communityChat":"Чат сообщества","communityChatText":"Вопросы, ошибки и пожелания","metaDescription":"Смотрите цены CSFloat или Skinport на ячейках инвентаря Steam, сравнивайте экземпляры в стопках и переключайте вкладки во время переноса в хранилища CS2.","compactMarket":"Рынок и редкие паттерны","compactMarketText":"Смотрите float, seed, наклейки и брелоки, фазы Doppler и Gamma Doppler, процент Fade для поддерживаемых моделей и тиры редких паттернов. Сортируйте и фильтруйте лоты на старом и новом рынке Steam, включая интерфейс SIH. Карточку конкретного лота можно сохранить в PNG.","compactStorage":"Хранилища и массовые переносы","compactStorageText":"Переносите выбранные предметы в хранилище, обратно в инвентарь или между хранилищами. После подтверждения можно переключиться на другую вкладку. Оставьте вкладку хранилищ открытой, чтобы она получала подтверждения. Хранилища можно переименовывать и покупать с отдельным подтверждением платежа. Выставленные на продажу предметы отмечены и исключены из переноса и крафта.","compactCharts":"Графики и анализ рынка","compactChartsText":"Сравнивайте цены покупки и продажи Steam, спред и объём продаж. На графике есть зоны поддержки и сопротивления, режимы цены и объёма, RSI и MACD и прогноза. Аномальные цены отмечаются отдельно и исключаются из показателей и прогноза. Объём сравнивается за два семидневных периода.","compactSettings":"Вид и настройки под вас","compactSettingsText":"Темы, точность float, компактные строки, картинки и фильтры. Режим стримера скрывает аккаунт, ID и суммы, сохраняя названия хранилищ. У Scanner десять языков; у хранилищ и крафта — русский и английский.","compactStart":"Как начать","compactStartText":"После установки откройте лот CS2 или инвентарь Steam. Для работы с хранилищами закройте игру и войдите по QR или по логину и паролю. Подтвердите вход, если этого потребует Steam Guard. Галочка «Запомнить вход» позволит восстановить действующую сессию после перезапуска Chrome.","compactPrivacy":"Вход в хранилища проходит напрямую через Valve. Цены из публичных прайсов CSFloat и Skinport сопоставляются с предметами на устройстве.","demoMarket":"Рынок","demoStorage":"Хранилище","demoFilter":"Float ≤ 0.07","demoFound":"По фильтру: {n} / 4","demoLoad":"Добавить цену-пример","demoReset":"Сбросить","demoBefore":"До комиссии","demoAfter":"После комиссии","demoCoverage":"Учтено: {n} / 200 предметов","demoHint":"Демо-данные. Цены условные.","demoQuantity":"100 предметов","demoStorageHelp":"Пример USD · комиссия 2%, округление вверх за предмет.","demoModes":"Попробовать функции","demoMarketLabel":"Пример отбора по float","demoStorageLabel":"Пример оценки по известным ценам","compactAccount":"Поиск по аккаунту и оценка USD","compactAccountText":"Ищите предметы по рыночному названию, состоянию, коллекции, float, паттерну или ID в инвентаре и прочитанных хранилищах. Для оценки выберите цены CSFloat или Skinport в USD либо отдельные котировки Steam. Рядом с суммой видно, сколько предметов учтено.","compactCraft":"Крафты и поиск выгодных составов","compactCraftText":"Собирайте контракты из 10 скинов или 5 тайных предметов одной редкости и режима StatTrak. Сравнивайте вероятность исходов, прогноз float и износа, стоимость, EV, ROI и шанс прибыли после комиссии. Ищите лучшие найденные составы из своих предметов. Расходование требует отдельного подтверждения; расчёты не гарантируют прибыль.","compactRadar":"Радар рынка","compactRadarText":"Следите за точными вариантами на рынке Steam. Задавайте цену входа в USD или UAH, сравнивайте минимум, продажи за 7 и 30 дней и изменение числа активных предложений. Данные обновляются по кнопке через открытую вкладку рынка.","compactCollection":"Экспорт CSV и напоминания","compactCollectionText":"Выгружайте инвентарь, хранилища или выделение в CSV для Excel, по экземплярам или по рыночным вариантам. При неполном чтении видно покрытие аккаунта. Сроки блокировки и защиты после обмена показаны там, где Steam передал дату. Напоминания можно включить в окне хранилищ.","homeTitle":"CS2 Float Scanner 1.13.0 — цены и стопки в инвентаре Steam","compactInventory":"Цены и стопки в инвентаре Steam","compactInventoryText":"Выберите «Сетку» или «Стопки» над инвентарём. Откройте стопку, чтобы сравнить экземпляры одного рыночного варианта. На ячейках видна цена CSFloat или Skinport в USD, на стопках — цена за один предмет. Сортировка включается отдельно и может использовать другую площадку. Поддерживаются группы SIH."}};
+// Generated with scripts/build-website-i18n.mjs
+const translations = {
+  "en": {
+    "homeTitle": "CS2 Float Scanner — floats, prices and inventory tools for Steam · 1.15.0 preview",
+    "metaDescription": "Compare floats, patterns and prices on the Steam Market, manage CS2 Storage Units and track your collection. Try the interactive demo before installing the Chrome extension.",
+    "skip": "Skip to content",
+    "nav": "Main navigation",
+    "navHome": "Home",
+    "navDemo": "Live demo",
+    "navFeatures": "Features",
+    "navChanges": "Changelog",
+    "navCommunity": "Community",
+    "lang": "Website language",
+    "menu": "Menu",
+    "install": "Add to Chrome",
+    "shortInstall": "Install",
+    "heroKicker": "Chrome extension for Steam",
+    "heroTitle": "CS2 skins,",
+    "heroAccent": "in detail.",
+    "heroText": "Spot low floats and rare patterns on the Steam Market. Compare prices and manage your inventory without leaving Chrome.",
+    "tryDemo": "Try the demo",
+    "free": "Free",
+    "languages": "10 languages",
+    "noSignup": "No scanner account needed",
+    "scanner": "Skin inspection demo",
+    "previous": "Previous skin",
+    "next": "Next skin",
+    "copyFloat": "Copy float",
+    "copied": "Copied",
+    "factory": "Factory New",
+    "minimal": "Minimal Wear",
+    "field": "Field-Tested",
+    "demoTitle": "Try the scanner",
+    "demoNote": "Sample data",
+    "demoModes": "Choose a tool to try",
+    "demoMarket": "Market",
+    "demoStorage": "Storage",
+    "demoRadar": "Radar",
+    "demoPortfolio": "Portfolio",
+    "demoMarketLabel": "Filter the example inventory by wear",
+    "marketTitle": "Find the lowest float",
+    "marketHelp": "Lower float means less wear. Set a limit to see which skins match, then sort by float or price.",
+    "demoFilter": "Float ≤ 0.07",
+    "demoFound": "Showing {n} / 4",
+    "item": "Skin",
+    "price": "Price",
+    "sortFloat": "Sort by float",
+    "sortPrice": "Sort by price",
+    "inspect": "Inspect this skin above",
+    "low": "Lowest float",
+    "demoStorageLabel": "Sample value of two Storage Units in USD",
+    "storageTitle": "Value your cases",
+    "storageHelp": "Load a price for each stack. Only priced items count toward the total. This example deducts a 2% fee, rounded up per case.",
+    "demoLoad": "Load price",
+    "demoQuantity": "100 items",
+    "demoBefore": "Before fees",
+    "demoAfter": "After fees",
+    "demoCoverage": "Priced {n} / 200",
+    "demoReset": "Reset",
+    "radarTitle": "Set a target price",
+    "radarHelp": "Move the target to see when Radar would notify you. This example watches for a drop in the lowest Steam listing.",
+    "radarTrack": "Notify at or below",
+    "radarLow": "Lowest listing",
+    "radarMet": "Target reached",
+    "radarWait": "Waiting for a drop of {amount}",
+    "portfolioTitle": "Track your collection",
+    "portfolioHelp": "Compare two periods to see how your inventory and Storage Units changed in value. The chart uses sample valuations.",
+    "portValue": "Collection value",
+    "week": "7 days",
+    "month": "30 days",
+    "day": "Day",
+    "preview": "1.15.0 preview",
+    "noAction": "This demo won’t send notifications or access your Steam account.",
+    "featuresTitle": "Explore the tools",
+    "releaseStatus": "Version 1.15.0 is prepared for release. The Chrome Web Store lists the version available to install.",
+    "changesTitle": "What’s new",
+    "updated": "Updated December 13, 2026 · version 1.15.0",
+    "archive": "1.8.0 and earlier · archive in English",
+    "policyTitle": "Privacy policy",
+    "privacyLink": "Privacy",
+    "contact": "Contact",
+    "independent": "Independent project. Not affiliated with Valve or Steam.",
+    "communityTitle": "Join us on Telegram",
+    "communityText": "Follow new releases or bring a question to the chat.",
+    "communityChannel": "Telegram channel",
+    "communityChat": "Community chat",
+    "back": "Back to the scanner",
+    "contents": "On this page",
+    "store": "Chrome Web Store",
+    "compactMarket": "Floats, patterns and stickers",
+    "compactMarketText": "Compare wear, paint seeds, stickers and charms next to Steam listings. Filter by float or seed, check supported Fade percentages and Doppler phases, then share an item card as a PNG.",
+    "compactInventory": "Inventory prices and stacks",
+    "compactInventoryText": "See CSFloat or Skinport quotes on inventory tiles. Group matching items into stacks and compare the float, pattern and stickers of individual copies. Steam Inventory Helper layouts are supported.",
+    "compactStorage": "Storage Units and transfers",
+    "compactStorageText": "Search across Storage Units, select matching items and move them in batches. Keep the Storage tab open while you work in another tab. Version 1.15.0 adds a compact grid alongside the list.",
+    "compactAccount": "Valuation and portfolio",
+    "compactAccountText": "Choose CSFloat, Skinport or Steam to see estimated values before and after fees. Starting with 1.15.0, compare saved values over 1, 7 or 30 days and add purchase costs for an estimated profit. Missing prices are excluded.",
+    "compactCraft": "Trade-up contracts",
+    "compactCraftText": "Build contracts with 5 or 10 eligible items. Preview possible outcomes, their odds, estimated ROI and the chance of profit after fees. Outcomes are random. Only confirming the contract consumes the items.",
+    "compactRadar": "Market Radar and alerts",
+    "compactRadarText": "Track the lowest Steam listing, sales and active listings in currencies such as USD and UAH. In 1.15.0, turn on Chrome alerts for either a price rise or a drop. Checks run while Chrome is open and can be delayed by Steam limits.",
+    "compactCollection": "Exports and trade locks",
+    "compactCollectionText": "Export the inventory, loaded Storage Units or a selection to CSV for a spreadsheet. View known trade restriction dates and set a reminder to check the item when its timer ends.",
+    "compactCharts": "Prices, listings and orders",
+    "compactChartsText": "Compare bids, asking prices, spreads and sales volume. Check RSI, MACD and historical price ranges. Review your own listings and buy orders against current prices before confirming changes on Steam.",
+    "compactSettings": "Languages and privacy",
+    "compactSettingsText": "Choose from 10 scanner languages, light and dark themes and different float precision levels. Streamer mode hides your account details, IDs and totals. Storage Unit names stay visible.",
+    "compactStart": "How to get started",
+    "compactStartText": "Add the extension to Chrome and open a CS2 listing or your Steam inventory. Scanning needs no extra account. To manage Storage Units, close CS2 and sign in directly with Steam in the extension. Confirm in Steam Guard when prompted.",
+    "policyLead": "How the extension uses data on Steam and in Storage Units, Market Radar and Portfolio."
+  },
+  "ru": {
+    "homeTitle": "CS2 Float Scanner — float, цены и инвентарь Steam · обзор 1.15.0",
+    "metaDescription": "Сравнивай float, паттерны и цены на торговой площадке Steam, управляй хранилищами CS2 и следи за коллекцией. Попробуй демо расширения для Chrome.",
+    "skip": "К содержимому",
+    "nav": "Основная навигация",
+    "navHome": "Главная",
+    "navDemo": "Демо",
+    "navFeatures": "Возможности",
+    "navChanges": "Обновления",
+    "navCommunity": "Сообщество",
+    "lang": "Язык сайта",
+    "menu": "Меню",
+    "install": "Установить в Chrome",
+    "shortInstall": "Установить",
+    "heroKicker": "Расширение для Steam",
+    "heroTitle": "Скины CS2",
+    "heroAccent": "в деталях.",
+    "heroText": "Находи низкий float и редкие паттерны на рынке Steam. Сравнивай цены и управляй инвентарём прямо в браузере.",
+    "tryDemo": "Попробовать демо",
+    "free": "Бесплатно",
+    "languages": "10 языков",
+    "noSignup": "Без отдельной регистрации",
+    "scanner": "Пример осмотра скина",
+    "previous": "Предыдущий скин",
+    "next": "Следующий скин",
+    "copyFloat": "Скопировать float",
+    "copied": "Скопировано",
+    "factory": "Прямо с завода",
+    "minimal": "Немного поношенное",
+    "field": "После полевых испытаний",
+    "demoTitle": "Сканер в деле",
+    "demoNote": "Демо-данные",
+    "demoModes": "Выбрать инструмент для демо",
+    "demoMarket": "Рынок",
+    "demoStorage": "Хранилища",
+    "demoRadar": "Радар",
+    "demoPortfolio": "Портфель",
+    "demoMarketLabel": "Фильтр предметов по износу",
+    "marketTitle": "Найди лучший float",
+    "marketHelp": "Чем ниже float, тем меньше износ. Задай порог и отсортируй подходящие скины по float или цене.",
+    "demoFilter": "Float ≤ 0,07",
+    "demoFound": "Показано {n} / 4",
+    "item": "Скин",
+    "price": "Цена",
+    "sortFloat": "Сортировать по float",
+    "sortPrice": "Сортировать по цене",
+    "inspect": "Показать этот скин в сканере",
+    "low": "Лучший float",
+    "demoStorageLabel": "Пример оценки двух хранилищ в USD",
+    "storageTitle": "Узнай стоимость кейсов",
+    "storageHelp": "Загрузи цену каждой стопки. В сумму попадают только оценённые предметы. В примере комиссия 2% округляется вверх до цента за кейс.",
+    "demoLoad": "Загрузить цену",
+    "demoQuantity": "100 шт.",
+    "demoBefore": "До комиссии",
+    "demoAfter": "После комиссии",
+    "demoCoverage": "Оценено {n} / 200",
+    "demoReset": "Сбросить",
+    "radarTitle": "Задай целевую цену",
+    "radarHelp": "Измени порог и посмотри, когда сработает уведомление. В этом примере радар следит за снижением минимальной цены в Steam.",
+    "radarTrack": "Оповестить при цене не выше",
+    "radarLow": "Минимум Steam",
+    "radarMet": "Цель достигнута",
+    "radarWait": "Ждём снижения на {amount}",
+    "portfolioTitle": "Следи за коллекцией",
+    "portfolioHelp": "Сравни периоды и посмотри, как менялась стоимость инвентаря и хранилищ. График построен на примерах оценок.",
+    "portValue": "Стоимость коллекции",
+    "week": "7 дней",
+    "month": "30 дней",
+    "day": "День",
+    "preview": "Обзор 1.15.0",
+    "noAction": "Демо не отправляет уведомлений и не запрашивает доступ к Steam.",
+    "featuresTitle": "Возможности расширения",
+    "releaseStatus": "Версия 1.15.0 подготовлена к выпуску. Доступная для установки версия указана в Chrome Web Store.",
+    "changesTitle": "Что нового",
+    "updated": "Обновлено 13 декабря 2026 · версия 1.15.0",
+    "archive": "1.8.0 и ранее · архив на английском",
+    "policyTitle": "Конфиденциальность",
+    "privacyLink": "Конфиденциальность",
+    "contact": "Связаться",
+    "independent": "Независимый проект. Не связан с Valve или Steam.",
+    "communityTitle": "Мы в Telegram",
+    "communityText": "В канале рассказываем об обновлениях, в чате отвечаем на вопросы.",
+    "communityChannel": "Канал",
+    "communityChat": "Чат сообщества",
+    "back": "К сканеру",
+    "contents": "На этой странице",
+    "store": "Chrome Web Store",
+    "compactMarket": "Float, паттерны и наклейки",
+    "compactMarketText": "Сравнивай износ, паттерны, наклейки и брелоки рядом с лотами Steam. Отбирай по float и seed, проверяй процент Fade и фазы Doppler у поддерживаемых скинов. Карточку предмета можно сохранить в PNG.",
+    "compactInventory": "Цены и стопки в инвентаре",
+    "compactInventoryText": "Выбери цены CSFloat или Skinport для ячеек инвентаря. Собери одинаковые предметы в стопки и сравни float, паттерны и наклейки каждой копии. Поддерживаются и группы Steam Inventory Helper.",
+    "compactStorage": "Хранилища и переносы",
+    "compactStorageText": "Ищи предметы сразу в нескольких хранилищах и перемещай их группами. Пока идёт перенос, можно работать в другой вкладке. Оставь вкладку хранилищ открытой. В 1.15.0 к списку добавлена компактная сетка.",
+    "compactAccount": "Оценка и портфель",
+    "compactAccountText": "Выбери CSFloat, Skinport или Steam и сравни оценку до и после комиссий. С версии 1.15.0 можно смотреть историю за 1, 7 и 30 дней и указывать цену покупки для оценки прибыли. Предметы без цены в расчёт не входят.",
+    "compactCraft": "Крафт и поиск контрактов",
+    "compactCraftText": "Собирай контракты из 5 или 10 подходящих предметов. Смотри возможные результаты, их вероятность, расчётный ROI и шанс прибыли после комиссии. Результат случаен. Предметы расходуются только при подтверждении контракта.",
+    "compactRadar": "Радар и уведомления о ценах",
+    "compactRadarText": "Следи за минимальной ценой Steam, продажами и числом лотов. Поддерживаются USD, UAH и другие валюты. В 1.15.0 можно включить уведомления о росте или падении цены. Проверки идут, пока открыт Chrome, с учётом ограничений Steam.",
+    "compactCollection": "Выгрузка и блокировки",
+    "compactCollectionText": "Выгружай инвентарь, загруженные хранилища или выбранные предметы в CSV для таблиц. Если известен срок блокировки, поставь напоминание проверить предмет после её окончания.",
+    "compactCharts": "Цены, продажи и заявки",
+    "compactChartsText": "Сравнивай заявки, цены продажи, спред и объём продаж. Изучай RSI, MACD и диапазоны цен на графике. Сверяй свои лоты и заявки с рынком перед подтверждением изменений в Steam.",
+    "compactSettings": "Языки и приватность",
+    "compactSettingsText": "В сканере есть 10 языков, светлая и тёмная темы и настройка точности float. Режим стримера скрывает данные аккаунта, ID и суммы. Названия хранилищ остаются видимыми.",
+    "compactStart": "Как начать",
+    "compactStartText": "Установи расширение в Chrome и открой лот CS2 или инвентарь Steam. Для сканирования отдельная регистрация не нужна. Чтобы управлять хранилищами, закрой CS2, войди через Steam в расширении и подтверди вход в Steam Guard, если потребуется.",
+    "policyLead": "Как расширение использует данные в Steam, хранилищах, радаре и портфеле."
+  }
+};
+(function startWebsite(){
+  const doc=document.documentElement;
+  const header=document.querySelector('.nav');
+  const toggle=header.querySelector('.hamburger');
+  const navigation=header.querySelector('.nav-links');
+  const storeLink=header.querySelector('.nav-install').cloneNode(true);
+  storeLink.className='store-link';
+  storeLink.querySelector('span').dataset.i18n='install';
+  navigation.append(storeLink);
+  const sections=document.querySelectorAll('[data-language-content]');
+  const file=location.pathname.split('/').pop();
+  const home=!file||file==='index.html';
+  const url=new URL(location.href);
+  const storageKey='scannerWebsiteLanguage';
+  let saved='';
+  try { saved=localStorage.getItem(storageKey); } catch {}
+  const supported=lang=>Object.hasOwn(translations,lang);
 
-let language='en';
-const richText=new Set(['heroTitle','featuresTitle','storageTitle','floatTitle','shareTitle','howTitle','privacyTitle','ctaTitle']);
-function applyLanguage(value){
- language=value==='ru'?'ru':'en';const words=translations[language];document.documentElement.lang=language;
- for(const node of document.querySelectorAll('[data-i18n]')){
-  const key=node.dataset.i18n;if(words[key]===undefined)continue;
-  if(richText.has(key))node.innerHTML=words[key];else node.textContent=words[key];
- }
- for(const button of document.querySelectorAll('[data-language]'))button.setAttribute('aria-pressed',String(button.dataset.language===language));
- for(const section of document.querySelectorAll('[data-language-content]'))section.hidden=section.dataset.languageContent!==language;
- for(const link of document.querySelectorAll('a[href]')){
-  const url=new URL(link.href);if(url.origin!==location.origin)continue;
-  const name=url.pathname.split('/').pop();if(!['','index.html','changelog.html','privacy-policy.html'].includes(name))continue;
-  url.searchParams.set('lang',language);link.href=url.pathname+url.search+url.hash;
- }
- for(const nav of document.querySelectorAll('.nav-links'))nav.setAttribute('aria-label',language==='ru'?'Основная навигация':'Main navigation');
- for(const picker of document.querySelectorAll('.languages'))picker.setAttribute('aria-label',language==='ru'?'Язык сайта':'Website language');
- const current=new URL(location.href);current.searchParams.set('lang',language);history.replaceState(null,'',current.pathname+current.search+current.hash);
- try{localStorage.setItem('scannerWebsiteLanguage',language);}catch{}
- const page=location.pathname.split('/').pop(),titles={'privacy-policy.html':['Privacy policy','Конфиденциальность'],'changelog.html':['Changelog','Изменения']};
- document.title=titles[page]?titles[page][language==='ru'?1:0]+' — CS2 Float Scanner':words.homeTitle;
- if(page===''||page==='index.html')document.querySelector('meta[name="description"]')?.setAttribute('content',words.metaDescription);
- window.dispatchEvent(new Event('scanner-site-language'));
-}
-document.querySelectorAll('[data-language]').forEach(button=>button.addEventListener('click',()=>applyLanguage(button.dataset.language)));
-let preferred=new URLSearchParams(location.search).get('lang');if(!preferred)try{preferred=localStorage.getItem('scannerWebsiteLanguage');}catch{}
-applyLanguage(preferred||'en');
+  function setMenu(open) {
+    header.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+  }
+  toggle.addEventListener('click',event=>{
+    const opening=!header.classList.contains('open');
+    setMenu(opening);
+    if(opening&&!event.detail)navigation.querySelector('a').focus();
+  });
+  navigation.addEventListener('click',()=>setMenu(false));
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'&&header.classList.contains('open')) {
+      setMenu(false);
+      toggle.focus();
+    }
+    if(event.key==='Tab')doc.classList.add('keyboard');
+  });
+  function outside(event) {if(!header.contains(event.target))setMenu(false);}
+  document.addEventListener('focusin',outside);
+  document.addEventListener('pointerdown',event=>{
+    doc.classList.remove('keyboard');
+    outside(event);
+  });
+  const desktop=matchMedia('(min-width: 940px)');
+  desktop.addEventListener('change',()=>setMenu(false));
+  const contents=document.querySelector('.contents details');
+  if(contents){
+    const fitContents=()=>{contents.open=desktop.matches;};
+    fitContents();
+    desktop.addEventListener('change',fitContents);
+    contents.addEventListener('click',event=>{
+      if(!desktop.matches&&event.target.closest('a'))contents.open=false;
+    });
+    const links=[...contents.querySelectorAll('a')].map(link=>({
+      link, target:document.getElementById(link.hash.slice(1))
+    }));
+    let active;
+    function markSection(){
+      if(!contents.open)return;
+      const visible=links.filter(({link})=>!link.parentElement.hidden);
+      const threshold=header.offsetHeight+50;
+      const current=visible.filter(({target})=>target.getBoundingClientRect().top<=threshold).at(-1) || visible[0];
+      if(current?.link===active)return;
+      active?.removeAttribute('aria-current');
+      active=current?.link;
+      active?.setAttribute('aria-current','location');
+    }
+    contents.addEventListener('toggle',markSection);
+    window.addEventListener('scanner-site-language',markSection);
+    window.addEventListener('scroll',markSection,{passive:true});
+    window.addEventListener('resize',markSection);
+  }
+
+  function applyLanguage(lang) {
+    const words=translations[lang];
+    doc.lang=lang;
+    document.title=home?words.homeTitle:words[file==='privacy-policy.html'?'policyTitle':'navChanges']+' — CS2 Float Scanner';
+    if(home)document.querySelector('meta[name="description"]').content=words.metaDescription;
+    for(const node of document.querySelectorAll('[data-i18n]'))node.textContent=words[node.dataset.i18n];
+    for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',words[node.dataset.label]);
+    for(const node of document.querySelectorAll('[data-tip]'))node.title=words[node.dataset.tip];
+    for(const button of document.querySelectorAll('[data-language]'))button.setAttribute('aria-pressed',String(button.dataset.language===lang));
+    for(const section of sections)section.hidden=section.dataset.languageContent!==lang;
+    const current=new URL(location.href);
+    current.searchParams.set('lang',lang);
+    const anchor=document.getElementById(current.hash.slice(1));
+    const move=anchor?.closest('[data-language-content]')?.hidden;
+    if(move)current.hash=anchor.id.replace(/-(ru|en)$/,'-'+lang);
+    if(location.protocol!=='file:')history.replaceState(null,'',current);
+    else if(move)location.replace(current.hash);
+    if(move)document.getElementById(current.hash.slice(1))?.scrollIntoView();
+    for(const link of document.querySelectorAll('a[href]')) {
+      const dest=new URL(link.href);
+      if(dest.origin!==url.origin||!['http:','https:','file:'].includes(dest.protocol))continue;
+      if(!['','index.html','privacy-policy.html','changelog.html'].includes(dest.pathname.split('/').pop()))continue;
+      if(dest.protocol==='file:'){
+        if(dest.pathname.endsWith('/'))dest.pathname+='index.html';
+        if(dest.pathname===url.pathname&&dest.hash)continue;
+      }
+      dest.searchParams.set('lang',lang);
+      link.href=dest.href;
+    }
+    try {localStorage.setItem(storageKey,lang);} catch {}
+    window.dispatchEvent(new Event('scanner-site-language'));
+  }
+  for(const button of document.querySelectorAll('[data-language]')) {
+    button.addEventListener('click',()=>applyLanguage(button.dataset.language));
+  }
+  const preferred=[url.searchParams.get('lang'),saved,navigator.language?.split('-')[0],'en'].find(supported);
+  applyLanguage(preferred);
+  function openSection() {
+    const target=document.getElementById(location.hash.slice(1));
+    if(target?.tagName==='DETAILS')target.open=true;
+  }
+  window.addEventListener('hashchange',openSection);
+  openSection();
+  for(const link of document.querySelectorAll('a[href*="#"]'))link.addEventListener('click',()=>{
+    if(link.hash===location.hash)openSection();
+  });
+})();
