@@ -173,10 +173,51 @@
     $('portfolio-dates').replaceChildren(...[1,period].map(day=>Object.assign(document.createElement('span'),{textContent:words.day+' '+day})));
   }
   for(const button of all('[data-period]'))button.onclick=()=>{period=Number(button.dataset.period);draw();};
+
+  const topics=all('[data-topic]');
+  function showExample(button){
+    if(button.getAttribute('aria-pressed')==='true')return;
+    for(const topic of topics){
+      const active=topic===button;
+      topic.setAttribute('aria-pressed',String(active));
+      const panel=$(topic.getAttribute('aria-controls'));
+      panel.hidden=!active;
+      if(active)animate(panel,[{opacity:.5,transform:'translateY(3px)'},{opacity:1,transform:'none'}],155);
+    }
+  }
+  topics.forEach((button,index)=>{
+    button.addEventListener('click',()=>showExample(button));
+    button.addEventListener('keydown',event=>{
+      const step=getComputedStyle(button.parentNode).gridTemplateColumns.split(' ').length;
+      const moves={ArrowDown:step,ArrowUp:-step,ArrowRight:1,ArrowLeft:-1,Home:-index,End:topics.length-1-index};
+      if(!Object.hasOwn(moves,event.key))return;
+      event.preventDefault();
+      const target=topics[(index+moves[event.key]+topics.length)%topics.length];
+      target.focus();
+      showExample(target);
+    });
+  });
+  // This example uses a $100 purchase and whole percentage points. The
+  // requested proceeds are whole dollars, so both fees are exact in cents.
+  function updateProfit(){
+    const goal=$('profit-goal').valueAsNumber;
+    const proceeds=10000+100*goal;
+    $('goal-percent').textContent='+'+goal+'%';
+    $('profit-goal').setAttribute('aria-valuetext',$('goal-percent').textContent);
+    $('goal-total').textContent=usd(proceeds+Math.floor(proceeds*.05)+Math.floor(proceeds*.10));
+  }
+  $('profit-goal').addEventListener('input',updateProfit);
   function render(){
     const lang=document.documentElement.lang;
     words=translations[lang];
     currency=new Intl.NumberFormat(lang==='ru'?'ru-RU':'en-US',{style:'currency',currency:'USD'});
+    const release=document.querySelector('[data-release-link]');
+    release.hash='release-1-16-'+lang;
+    for(const value of all('[data-usd-cents]'))value.textContent=usd(Number(value.dataset.usdCents));
+    const uah=new Intl.NumberFormat(lang,{minimumFractionDigits:2,maximumFractionDigits:2});
+    $('range-prices').textContent=uah.format(25.49)+' – '+uah.format(43.12)+' ₴';
+    $('median-price').textContent=uah.format(33.23)+' ₴';
+    updateProfit();
     showSkin(skin,false);
     updateMarket();
     updateStorage();

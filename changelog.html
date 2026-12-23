@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b10">
-  <title>Changelog — CS2 Float Scanner</title>
+  <title>CS2 Float Scanner 1.16.0 — Changelog</title>
+  <meta name="description" content="Explore CS2 Float Scanner 1.16.0. Review Steam trades, protect valuable items, list duplicates, follow Market Pulse and track profit after fees.">
   <link rel="canonical" href="https://cs2floatscanner.github.io/changelog.html">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="alternate icon" href="icon48.png">
   <link rel="preload" href="assets/fonts/Inter-variable.ttf" as="font" type="font/ttf" crossorigin>
 
-  <link rel="stylesheet" href="site.css?v=15-scan">
-  <script defer src="site.js?v=15-scan"></script>
+  <link rel="stylesheet" href="site.css?v=16-tools">
+  <script defer src="site.js?v=16-tools"></script>
 </head>
 <body class="history">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -41,12 +42,13 @@
       <a href="./"><svg class="icon i-arrow " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg><span data-i18n="back">Back to the scanner</span></a>
       <h1 data-i18n="changesTitle">What’s new</h1>
 
-      <p class="updated" data-i18n="updated">Updated December 13, 2026 · version 1.15.0</p>
+      <p class="updated" data-i18n="updated">Updated December 23, 2026 · version 1.16.0</p>
     </div>
     <nav class="contents" data-label="contents">
       <details open>
         <summary><strong data-i18n="contents">On this page</strong></summary>
         <div data-language-content="en" lang="en">
+          <a href="#release-1-16-en">1.16.0</a>
           <a href="#release-1-15-en">1.15.0</a>
           <a href="#release-1-14-en">1.14.0</a>
           <a href="#release-1-13-en">1.13.0</a>
@@ -56,6 +58,7 @@
           <a href="#release-1-9-en">1.9.0</a>
         </div>
         <div data-language-content="ru" lang="ru" hidden>
+          <a href="#release-1-16-ru">1.16.0</a>
           <a href="#release-1-15-ru">1.15.0</a>
           <a href="#release-1-14-ru">1.14.0</a>
           <a href="#release-1-13-ru">1.13.0</a>
@@ -67,8 +70,59 @@
       </details>
     </nav>
     <div class="prose">
+        <section class="latest" id="release-1-16-en" data-language-content="en" lang="en">
+          <span class="badge">Version preview</span>
+          <h2>1.16.0 — listings, trades and portfolio</h2>
+          <p>The new extension menu shows your last portfolio valuation, Radar targets and a Market Pulse summary. Jump straight to a tool or hide personal figures.</p>
+          <nav class="release-index" aria-label="Topics in 1.16.0">
+            <a href="#v116-portfolio-en">Portfolio</a>
+            <a href="#v116-listings-en">Selling</a>
+            <a href="#v116-trades-en">Trades</a>
+            <a href="#v116-market-en">Market</a>
+            <a href="#v116-storage-en">Storage</a>
+            <a href="#v116-fixes-en">Fixes</a>
+          </nav>
+          <h3 id="v116-portfolio-en">Portfolio and transactions</h3>
+          <ul>
+            <li><strong>Purchase and sale history.</strong> Open Portfolio → Transactions to import completed CS2 purchases and sales from the Steam Community Market. Review remaining quantities, average cost and realized profit or loss. Correct costs manually or enable updates every 30 minutes while Chrome is open.</li>
+            <li><strong>Break-even and profit targets.</strong> Find the lowest buyer price that covers your purchase after fees. Set a profit target per item as an amount or a percentage.</li>
+            <li><strong>Profit alerts.</strong> Enable the bell for a target. Scanner checks prices in the background while Chrome is running, even if you close the Portfolio tab.</li>
+            <li><strong>Performance and folders.</strong> Sort by percentage change or return and group items into folders. Organizing your portfolio leaves items in their original locations on Steam.</li>
+            <li><strong>Liquidity.</strong> Check sales over 7 and 30 days. Scanner divides weekly Steam sales by the number of copies you own to estimate demand. A high score doesn’t guarantee a quick sale.</li>
+          </ul>
+          <h3 id="v116-listings-en">Inventory and selling</h3>
+          <ul>
+            <li><strong>Duplicate selection.</strong> Choose how many copies to keep in each group and rank them by float or ID. Scanner respects your current filters and keeps protected items in addition to your chosen count.</li>
+            <li><strong>Item protection.</strong> Pin a specific copy or set rules based on price, item type, rare patterns, float and attachments. Scanner skips protected copies in bulk listings, duplicate selection and trade-ups. Steam offers show a warning.</li>
+            <li><strong>Bulk listings.</strong> Match the Steam low, go one price step below it, add a markup or enter a custom price. Review fees and proceeds, including warnings for unusually low prices. Scanner submits listings only after you confirm. Steam may require an additional confirmation.</li>
+          </ul>
+          <h3 id="v116-trades-en">Steam trades</h3>
+          <ul>
+            <li><strong>Trade analysis.</strong> Compare what you give and receive in USD using Steam, CSFloat or Skinport prices. Adjust the price of an exceptional item manually. Scanner hides the difference when valuations are incomplete.</li>
+            <li><strong>Offer changes.</strong> Pin the contents to spot items added or removed before you trade. Scanner also flags offers where you receive nothing in return. You confirm the trade in Steam.</li>
+          </ul>
+          <h3 id="v116-market-en">Market and charts</h3>
+          <ul>
+            <li><strong>Market Pulse.</strong> Compare changes in prices and sales over 1, 7 or 30 days for cases, skins, capsules or your Radar list. See the biggest movers and add items to Radar.</li>
+            <li><strong>Competition.</strong> Compare your listings and buy orders with the best competing price, the price gap and the quantity available at better prices. Optional five-minute checks run while the section and tab are visible. Checks never edit your orders.</li>
+            <li><strong>Price forecast.</strong> With enough trading history, Monte Carlo simulations generate 1,000 paths for 7, 14 or 30 days. The model uses 7-, 30- and 60-day trends, sales volume and a recent order book. It uses sales alone if a suitable order book is unavailable.</li>
+            <li><strong>Reading the chart.</strong> Yellow shows the median, thin lines show example paths and blue marks the projected range. You can hide the examples. The share above the last price describes simulated paths. Historical checks use sales only. Actual prices can fall outside the range.</li>
+          </ul>
+          <h3 id="v116-storage-en">Storage Units and trade-ups</h3>
+          <ul>
+            <li><strong>Steam sign-in and reconnection.</strong> Follow connection progress from Steam sign-in to the CS2 inventory. QR and password sign-in include Steam Guard prompts. Reuse a confirmed session if CS2 is unavailable. Remember sign-in now saves the session as soon as Steam confirms it.</li>
+            <li><strong>Account search.</strong> Locate copies in your inventory and loaded Storage Units. Scanner warns you when some units haven’t been read yet.</li>
+            <li><strong>Missing trade-up inputs.</strong> See remaining slots, add eligible items you own and filter possible additions by collection. Compare candidates and open them on the Steam Market.</li>
+          </ul>
+          <h3 id="v116-fixes-en">Other improvements</h3>
+          <ul>
+            <li><strong>Inventory and SIH.</strong> Labels and controls adapt when Steam Inventory Helper is active. The Storage Units button appears only in your own CS2 inventory.</li>
+            <li><strong>Loading and item names.</strong> The catalog includes new items. Fixes address long lists of active sales and the availability of Technical Analysis and Deep Orders when a listing first opens.</li>
+          </ul>
+          <p class="explore-release"><a href="./#update">Explore the interactive examples →</a></p>
+          <p data-i18n="releaseStatus">This is a preview of 1.16.0. Check the Chrome Web Store for the version available to install.</p>
+        </section>
         <section id="release-1-15-en" data-language-content="en" lang="en">
-          <span class="badge">Upcoming release</span>
           <h2>1.15.0 — Portfolio and price alerts</h2>
           <ul>
             <li>Compare saved inventory and Storage Unit values over 1, 7 or 30 days. Add purchase prices to estimate profit after fees. Items with missing prices or costs are excluded from that estimate.</li>
@@ -141,8 +195,59 @@
             <li>Telegram channel and community chat for updates, questions and feature requests.</li>
           </ul>
         </section>
+        <section class="latest" id="release-1-16-ru" data-language-content="ru" lang="ru" hidden>
+          <span class="badge">Обзор версии</span>
+          <h2>1.16.0 — продажи, обмены и портфель</h2>
+          <p>В новом главном меню видны последняя оценка портфеля, цели радара и сводка «Пульса рынка». Отсюда можно перейти к нужному инструменту или скрыть личные данные.</p>
+          <nav class="release-index" aria-label="Темы версии 1.16.0">
+            <a href="#v116-portfolio-ru">Портфель</a>
+            <a href="#v116-listings-ru">Продажа</a>
+            <a href="#v116-trades-ru">Обмены</a>
+            <a href="#v116-market-ru">Рынок</a>
+            <a href="#v116-storage-ru">Хранилища</a>
+            <a href="#v116-fixes-ru">Исправления</a>
+          </nav>
+          <h3 id="v116-portfolio-ru">Портфель и история сделок</h3>
+          <ul>
+            <li><strong>Учёт покупок и продаж.</strong> Открой «Портфель → Сделки» и загрузи завершённые операции CS2 с торговой площадки Steam. Сканер считает остаток, среднюю стоимость покупки и результат продаж. Цену покупки можно уточнить вручную. По желанию включи обновление каждые 30 минут, пока открыт Chrome.</li>
+            <li><strong>Цена выхода в ноль.</strong> Проверь, сколько должен заплатить покупатель, чтобы после комиссии ты вернул стоимость покупки. Для целевой прибыли укажи сумму на один предмет или процент.</li>
+            <li><strong>Оповещения о прибыли.</strong> Включи колокольчик у цели. Сканер проверяет цены в фоне, даже если вкладка портфеля закрыта. Для проверок нужен открытый Chrome.</li>
+            <li><strong>Динамика и папки.</strong> Сравни рост и падение цен в процентах, отсортируй позиции по доходности и разложи предметы по папкам. Папки не меняют расположение вещей в Steam.</li>
+            <li><strong>Ликвидность.</strong> Посмотри продажи за 7 и 30 дней. Для оценки ликвидности сканер делит число продаж в Steam за неделю на число твоих копий. Показатель помогает оценить спрос, но не предсказывает срок продажи.</li>
+          </ul>
+          <h3 id="v116-listings-ru">Инвентарь и продажа</h3>
+          <ul>
+            <li><strong>Дубликаты.</strong> Укажи, сколько копий оставить в каждой группе и как выбирать их по float или ID. Фильтры инвентаря сохраняются, защищённые экземпляры остаются сверх выбранного количества.</li>
+            <li><strong>Защита ценных предметов.</strong> Закрепи конкретную копию или задай правила по цене, типу, редкому паттерну, float и украшениям. Сканер пропустит защищённые предметы при массовой продаже, выборе дубликатов и крафте. В обмене он покажет предупреждение.</li>
+            <li><strong>Массовая продажа.</strong> Назначь минимум Steam, цену на шаг ниже, наценку или свою цену. Проверь комиссии и сумму к получению. Сканер выделит сильное занижение цены и отправит лоты только после твоего подтверждения. Steam может запросить дополнительное подтверждение.</li>
+          </ul>
+          <h3 id="v116-trades-ru">Обмены Steam</h3>
+          <ul>
+            <li><strong>Анализ предложения.</strong> Сравни, сколько отдаёшь и получаешь, по ценам Steam, CSFloat или Skinport в USD. Уточни стоимость редкой копии вручную. Если части цен нет, сканер скроет разницу.</li>
+            <li><strong>Проверка состава.</strong> Запомни состав и проверь, что добавили или убрали перед обменом. Сканер предупреждает, если ты ничего не получаешь взамен. Обмен подтверждаешь ты в Steam.</li>
+          </ul>
+          <h3 id="v116-market-ru">Рынок и графики</h3>
+          <ul>
+            <li><strong>Пульс рынка.</strong> Выбери кейсы, скины, капсулы или свой радар и сравни изменение цены и объёма продаж за 1, 7 или 30 дней. Посмотри лидеров роста и падения, затем добавь интересующий предмет в радар.</li>
+            <li><strong>Конкуренция.</strong> В своих продажах и заявках проверь лучшую цену других участников, разницу с твоей ценой и число предметов по более выгодной цене. Можно включить проверку каждые пять минут, пока раздел и вкладка на экране. Лоты и заявки сами не меняются.</li>
+            <li><strong>Прогноз цены.</strong> При достаточной истории торгов модель Монте-Карло строит 1 000 путей на 7, 14 или 30 дней. Она учитывает тренды за 7, 30 и 60 дней, объём продаж и свежий стакан заявок. Без подходящего стакана расчёт опирается на продажи.</li>
+            <li><strong>Как читать график.</strong> Жёлтая линия показывает медиану, тонкие линии — примеры путей, голубая область — расчётный диапазон. Примеры можно скрыть. Доля путей выше последней цены относится к модели. В проверке на истории используются только продажи. Фактические цены могут выйти за границы.</li>
+          </ul>
+          <h3 id="v116-storage-ru">Хранилища и крафт</h3>
+          <ul>
+            <li><strong>Вход и восстановление связи.</strong> Видно, на каком этапе подключение к Steam и CS2. Для QR и пароля появились подсказки Steam Guard. Если CS2 недоступна, подтверждённый вход можно использовать повторно. С настройкой «Запомнить вход» он сохраняется сразу после подтверждения Steam.</li>
+            <li><strong>Поиск на аккаунте.</strong> Проверь, где лежат нужные копии в инвентаре и загруженных хранилищах. Сканер предупреждает, если часть хранилищ ещё не прочитана.</li>
+            <li><strong>Недостающие предметы для крафта.</strong> Посмотри, сколько мест свободно в контракте. Добавь подходящие предметы из своих запасов, а для оставшихся мест сравни варианты по коллекциям и открой их на площадке Steam.</li>
+          </ul>
+          <h3 id="v116-fixes-ru">Другие изменения</h3>
+          <ul>
+            <li><strong>Инвентарь и SIH.</strong> Сканер подстраивает подписи и элементы управления, когда активен Steam Inventory Helper. Кнопка хранилищ теперь видна только в собственном инвентаре CS2.</li>
+            <li><strong>Загрузка данных.</strong> Обновлён каталог новых предметов. Исправлены загрузка длинных списков лотов и доступность кнопок «Технический анализ» и «Глубокие ордера» при первом открытии страницы.</li>
+          </ul>
+          <p class="explore-release"><a href="./#update">Посмотреть примеры на сайте →</a></p>
+          <p data-i18n="releaseStatus">Здесь показаны возможности версии 1.16.0. Доступную для установки версию смотри в Chrome Web Store.</p>
+        </section>
         <section id="release-1-15-ru" data-language-content="ru" lang="ru" hidden>
-          <span class="badge">Готовится к выпуску</span>
           <h2>1.15.0 — Портфель и уведомления о ценах</h2>
           <ul>
             <li>Сравнивай сохранённые оценки инвентаря и хранилищ за 1, 7 или 30 дней. Укажи цену покупки, чтобы оценить прибыль после комиссии. В расчёт входят предметы, у которых известны обе цены.</li>

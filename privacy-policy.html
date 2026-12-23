@@ -10,8 +10,8 @@
   <link rel="alternate icon" href="icon48.png">
   <link rel="preload" href="assets/fonts/Inter-variable.ttf" as="font" type="font/ttf" crossorigin>
 
-  <link rel="stylesheet" href="site.css?v=15-scan">
-  <script defer src="site.js?v=15-scan"></script>
+  <link rel="stylesheet" href="site.css?v=16-tools">
+  <script defer src="site.js?v=16-tools"></script>
 </head>
 <body class="policy">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -40,8 +40,8 @@
     <div class="doc-intro">
       <a href="./"><svg class="icon i-arrow " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg><span data-i18n="back">Back to the scanner</span></a>
       <h1 data-i18n="policyTitle">Privacy policy</h1>
-      <p class="lead" data-i18n="policyLead">How the extension uses data on Steam and in Storage Units, Market Radar and Portfolio.</p>
-      <p class="updated" data-i18n="updated">Updated December 13, 2026 · version 1.15.0</p>
+      <p class="lead" data-i18n="policyLead">How the scanner uses Steam data for inventory, trades, market analysis and your portfolio.</p>
+      <p class="updated" data-i18n="updated">Updated December 23, 2026 · version 1.16.0</p>
     </div>
     <nav class="contents" data-label="contents">
       <details open>
@@ -49,12 +49,14 @@
         <div data-language-content="en" lang="en">
           <a href="#section-1-en">Purpose and local processing</a>
           <a href="#section-2-en">Personal Market activity</a>
+          <a href="#selling-en">Selling, trades and protection</a>
           <a href="#section-3-en">Steam sign-in</a>
           <a href="#section-4-en">Local data and retention</a>
           <a href="#section-5-en">Public marketplace prices</a>
           <a href="#section-6-en">Other network requests</a>
           <a href="#section-7-en">Commands, purchases and crafting</a>
           <a href="#section-8-en">Portfolio</a>
+          <a href="#pulse-en">Market Pulse and forecasts</a>
           <a href="#section-9-en">Valuation and streamer mode</a>
           <a href="#section-10-en">Market Radar, CSV and reminders</a>
           <a href="#section-11-en">This website and your controls</a>
@@ -63,12 +65,14 @@
         <div data-language-content="ru" lang="ru" hidden>
           <a href="#section-1-ru">Назначение и локальная обработка</a>
           <a href="#section-2-ru">Личные позиции на рынке</a>
+          <a href="#selling-ru">Продажа, обмены и защита</a>
           <a href="#section-3-ru">Вход в Steam</a>
           <a href="#section-4-ru">Локальные данные и хранение</a>
           <a href="#section-5-ru">Публичные цены торговых площадок</a>
           <a href="#section-6-ru">Другие сетевые запросы</a>
           <a href="#section-7-ru">Действия, покупки и крафт</a>
           <a href="#section-8-ru">Портфель</a>
+          <a href="#pulse-ru">Пульс рынка и прогнозы</a>
           <a href="#section-9-ru">Оценка и режим стримера</a>
           <a href="#section-10-ru">Радар, CSV и напоминания</a>
           <a href="#section-11-ru">Этот сайт и управление данными</a>
@@ -80,11 +84,17 @@
         <section data-language-content="en" lang="en">
           <h2 id="section-1-en">Purpose and local processing</h2>
           <p>CS2 Float Scanner reads CS2 item details on supported Steam Market and inventory pages. Optional Storage tools authenticate with Valve, read inventories and Storage Units, search owned items, estimate value, move items, manage Storage names and purchases, and preview or execute user-confirmed trade-up contracts. There is no developer authentication server, advertising tracker or developer analytics backend.</p>
+          <p>The extension menu reads saved valuations, Radar targets and Market Pulse summaries locally. Opening the menu does not start Steam sign-in or fetch fresh prices. Its privacy preference is saved in this browser profile. The selected portfolio and its visibility setting last for the browser session.</p>
           <h2 id="section-2-en">Personal Market activity</h2>
           <p>The Market panel reads active sell listings and buy orders for the account signed in on Steam Community. Positions stay in the open page’s memory. Table preferences are saved locally in Chrome. When you confirm a price change, listing removal or order cancellation, the extension sends it directly to Steam.</p>
+          <p>Competition requests order books from Steam by game ID and exact market item name. Comparisons stay in page memory. Optional five-minute checks run only while the section and browser tab are visible. They cannot change orders or listings.</p>
+          <h2 id="selling-en">Selling, trades and protection</h2>
+          <p>The bulk listing tool reads inventory, wallet currency, fees and prices from Steam. It sends listing requests only after confirmation. To guard against duplicate listings, it records account IDs, asset IDs and submission times locally. Checks ignore attempts older than 24 hours.</p>
+          <p>Trade analysis reads the open Steam offer. Asset IDs, pinned contents and custom prices stay in the tab. The preferred price source is saved locally. Steam price requests include public item names and USD settings. Scanner matches optional CSFloat and Skinport catalogs locally. These services do not receive your offer, trade link, message or partner details. The analyzer cannot confirm a trade.</p>
+          <p>Protection rules stay in this browser profile. Manual locks store the Steam account and asset IDs until you unpin the copy or clear extension data. Protection uses cached USD prices and makes no additional network requests.</p>
           <h2 id="section-3-en">Steam sign-in</h2>
           <p>Sign-in with a Steam account name and password or QR connects directly to Valve’s Steam services. For password sign-in, the extension encrypts the password with the public key supplied by Steam and sends it directly to Valve. The extension does not save the password or Steam Guard code. Steam identifiers, inventory data and Storage Unit contents are used on your device to display and execute the transfers you select. No developer authentication backend receives your token or inventory.</p>
-          <p>By default, closing the management tab clears its sign-in. If you choose Remember sign-in when signing in with QR or a password, the extension encrypts the Steam session tokens and account name and stores them in this Chrome profile. Reopening Storage Units after a browser restart reconnects to Steam while the session is valid. Sign out deletes the saved sign-in and its encryption key. This data is not synced. After QR or password sign-in, Sign out also requests token revocation. Manage authorized devices in Steam’s security settings.</p>
+          <p>Scanner can reconnect using the Steam session in the current tab. By default, closing or reloading that tab clears the session. If you choose Remember sign-in for QR or password sign-in, the extension encrypts the Steam session tokens and account name and stores them in this Chrome profile as soon as Steam confirms sign-in, even if CS2 is unavailable. Reopening Storage Units after a browser restart reconnects to Steam while the session is valid. Sign out deletes the saved sign-in and its encryption key. This data is not synced. After QR or password sign-in, Sign out also requests token revocation. Manage authorized devices in Steam’s security settings.</p>
           <h2 id="section-4-en">Local data and retention</h2>
           <p>Chrome local storage holds language, theme, filters, pattern settings, streamer/display preferences and public price caches. Verified Storage snapshots, searches, craft selections and manual price drafts remain in open-tab memory and clear on reload or sign-out. The account-bound purchase-recovery journal stores Steam account, order/payment and relevant item identifiers, chosen Storage name, amount/currency and operation status. It contains no authentication tokens, Steam passwords or payment-card details and is not synced. Closing the tab does not delete that journal; completed/cancelled records remain until replaced by a later order or removed with extension data.</p>
           <h2 id="section-5-en">Public marketplace prices</h2>
@@ -97,6 +107,11 @@
           <h2 id="section-8-en">Portfolio</h2>
           <p>Portfolio uses the same daily valuation snapshots as Storage Units. Up to 180 saved days per Steam account, marketplace and currency remain on this device and can be viewed after signing out. Snapshots include valuation dates, Storage Unit names and IDs, item variants, quantities and available quotes. Optional daily saving uses fully read inventories and available fresh quotes while Storage Units is open. It sends no extra requests.</p>
           <p>Average purchase prices you enter are stored locally by account, marketplace, currency and variant until you clear a price or remove the extension data. The active selection is kept for the browser session. Streamer mode hides portfolio data on screen.</p>
+          <p>Portfolio can import completed CS2 purchases and sales using your Steam Community sign-in. Optional automatic updates check Steam every 30 minutes while Chrome is running. Transactions and cost adjustments are stored separately per Steam account in IndexedDB in this Chrome profile. They are not sent to third-party services. Use Portfolio → Transactions → Delete history to remove the local history and adjustments for this account.</p>
+          <p>Folders, targets and alert status are saved locally. When you enable an item’s bell, background checks can run while Chrome is open, even with the Portfolio tab closed. Steam receives the public item name and selected currency. With permission, the extension uses public CSFloat and Skinport USD price feeds. Matching and profit calculations happen locally. Notifications can display the item, marketplace and prices. Turn off the bell to stop tracking. Hiding Portfolio or enabling Storage privacy pauses these alerts.</p>
+          <h2 id="pulse-en">Market Pulse and forecasts</h2>
+          <p>Market Pulse requests Steam sales history by game ID and public item name. It can use an open Steam Market tab or a public request without cookies. Steam provides thumbnails. Summaries are cached locally and reused for 15 minutes. My Radar reads the saved list and adds items only when you choose Add to Radar. Portfolio liquidity uses Steam sales history on request.</p>
+          <p>The chart uses Steam price history, volume and available order book data. Simulated paths and historical checks are computed locally. Your chart settings, including whether example paths are visible, are saved in this Chrome profile.</p>
           <h2 id="section-9-en">Valuation and streamer mode</h2>
           <p>USD values are lowest-listing estimates, not guaranteed bids or sale proceeds. The net estimate uses a fee of 2% for CSFloat or 8% for Skinport, rounded up to a cent per item and excludes withdrawal fees and float, pattern or attachment premiums. Missing prices and unread Storage contents remain unknown. Streamer mode only changes what is shown: it conceals account identity, IDs, private custom item names and amounts while keeping Storage Unit names visible. It does not anonymize the Steam session or protect data from developer tools.</p>
           <h2 id="section-10-en">Market Radar, CSV and reminders</h2>
@@ -111,11 +126,17 @@
         <section data-language-content="ru" lang="ru" hidden>
           <h2 id="section-1-ru">Назначение и локальная обработка</h2>
           <p>CS2 Float Scanner читает данные предметов на поддерживаемых страницах рынка и инвентаря Steam. Дополнительные инструменты хранилищ выполняют вход через Valve, читают инвентарь и хранилища, ищут предметы, оценивают стоимость, перемещают предметы, управляют именами и покупкой хранилищ, рассчитывают и выполняют отдельно подтверждённые контракты. Сервера авторизации разработчика, рекламных трекеров и сервера аналитики разработчика нет.</p>
+          <p>Главное меню читает сохранённые оценки, цели радара и сводки «Пульса рынка» на устройстве. Открытие меню не запускает вход в Steam или загрузку цен. Настройка приватности меню сохраняется в профиле браузера. Выбор портфеля и настройка его видимости действуют в течение сеанса браузера.</p>
           <h2 id="section-2-ru">Личные позиции на рынке</h2>
           <p>Панель рынка читает активные лоты и заявки на покупку для аккаунта, открытого в Steam Community. Списки хранятся в памяти открытой страницы, а настройки таблицы — локально в Chrome. Когда вы подтверждаете изменение цены, снятие лота или отмену заявки, расширение передаёт это действие напрямую Steam.</p>
+          <p>В разделе «Конкуренция» расширение запрашивает у Steam стакан заявок по ID игры и точному названию предмета. Результаты сравнения остаются в памяти страницы. Автоматическая проверка раз в пять минут работает по желанию пользователя, пока видны раздел и вкладка. Она не меняет лоты и заявки.</p>
+          <h2 id="selling-ru">Продажа, обмены и защита</h2>
+          <p>При открытии массовой продажи расширение получает от Steam инвентарь, валюту кошелька, комиссии и цены. Запросы на выставление лотов отправляются после подтверждения. Для защиты от повторной отправки локально сохраняются ID аккаунта и предмета и время запроса. Попытки старше 24 часов при проверке игнорируются.</p>
+          <p>Анализатор читает открытое предложение обмена Steam. ID предметов, запомненный состав и ручные оценки остаются во вкладке. Выбор источника цен сохраняется локально. В Steam передаются публичные названия предметов и валюта USD. Поиск в подключённых каталогах CSFloat и Skinport происходит на устройстве. Предложение обмена, ссылка на обмен, сообщение и данные партнёра этим сервисам не передаются. Анализатор не может подтвердить обмен.</p>
+          <p>Правила защиты хранятся в профиле браузера. При ручном закреплении копии ID аккаунта Steam и предмета остаются на устройстве до снятия защиты или очистки данных расширения. Проверка использует сохранённые цены в USD без дополнительных сетевых запросов.</p>
           <h2 id="section-3-ru">Вход в Steam</h2>
           <p>Вход по логину и паролю или QR выполняется напрямую через Valve. При входе по паролю расширение шифрует его открытым ключом Steam и передаёт напрямую Valve. Расширение не сохраняет пароль и код Steam Guard. Идентификатор Steam, инвентарь и содержимое хранилищ используются локально для показа предметов и выбранных вами перемещений. Сервера разработчика для авторизации нет.</p>
-          <p>По умолчанию закрытие вкладки завершает локальный вход. Если при входе по QR или паролю выбрать «Запомнить вход», расширение зашифрует токены Steam и имя аккаунта и сохранит их в этом профиле Chrome. После перезапуска браузера хранилища откроются без повторного входа, пока сессия Steam действительна. Кнопка «Выйти» удаляет сохранённый вход и ключ шифрования. Эти данные не синхронизируются. После входа по QR или паролю кнопка «Выйти» также запрашивает отзыв токена. Авторизованными устройствами можно управлять в настройках безопасности Steam.</p>
+          <p>Расширение может повторно подключиться через сеанс Steam в текущей вкладке. По умолчанию её закрытие или перезагрузка завершает локальный сеанс. Если выбрать «Запомнить вход» при входе по QR или паролю, расширение шифрует токены Steam и имя аккаунта и сохраняет их в профиле Chrome сразу после подтверждения Steam, даже если CS2 недоступна. После перезапуска браузера хранилища откроются без повторного входа, пока сессия Steam действительна. Кнопка «Выйти» удаляет сохранённый вход и ключ шифрования. Эти данные не синхронизируются. После входа по QR или паролю кнопка «Выйти» также запрашивает отзыв токена. Авторизованными устройствами можно управлять в настройках безопасности Steam.</p>
           <h2 id="section-4-ru">Локальные данные и хранение</h2>
           <p>Chrome local storage хранит язык, тему, фильтры, паттерны, настройки отображения/стримера и публичный кэш цен. Проверенные снимки хранилищ, поиск, выбор крафта и ручные цены остаются в памяти вкладки до перезагрузки или выхода. Журнал восстановления покупки привязан к аккаунту и содержит ID Steam, заказа/платежа и нужных предметов, выбранное имя хранилища, сумму/валюту и этап. В нём нет токенов, пароля Steam и реквизитов карты; Chrome Sync не используется. Закрытие вкладки не удаляет журнал; завершённые/отменённые записи сохраняются до следующего заказа или удаления данных расширения.</p>
           <h2 id="section-5-ru">Публичные цены торговых площадок</h2>
@@ -128,6 +149,11 @@
           <h2 id="section-8-ru">Портфель</h2>
           <p>Портфель использует дневные снимки оценки из хранилищ. На устройстве остаются до 180 сохранённых дней для каждого аккаунта Steam, площадки и валюты. Они доступны и после выхода из Steam. Снимки содержат даты, названия и идентификаторы хранилищ, варианты предметов, количество и доступные котировки. При включённом ежедневном сохранении используются полностью прочитанный инвентарь и доступные свежие цены в открытой вкладке хранилищ. Дополнительных запросов нет.</p>
           <p>Введённые средние цены покупки сохраняются локально по аккаунту, площадке, валюте и варианту предмета до удаления цены или очистки данных расширения. Выбранный раздел хранится до завершения сеанса браузера. Режим стримера скрывает сведения о портфеле на экране.</p>
+          <p>Для импорта завершённых покупок и продаж CS2 портфель использует текущий вход в Steam Community. Автоматическое обновление можно включить раз в 30 минут, пока открыт Chrome. История и поправки к стоимости покупки хранятся в IndexedDB в профиле Chrome отдельно для каждого аккаунта Steam. Сторонним сервисам они не передаются. Для удаления истории и поправок этого аккаунта выберите «Портфель → Сделки → Удалить историю».</p>
+          <p>Папки, цели и состояние оповещений хранятся локально. Если включить колокольчик, цены проверяются в фоне, пока открыт Chrome, в том числе при закрытой вкладке портфеля. Steam получает публичное название предмета и валюту. С разрешения пользователя доступны публичные прайсы CSFloat и Skinport в USD. Поиск цен и расчёт прибыли выполняются на устройстве. В уведомлении могут быть видны предмет, площадка и цены. Выключите колокольчик, чтобы прекратить отслеживание. Скрытие портфеля или включение приватности в хранилищах приостанавливает эти оповещения.</p>
+          <h2 id="pulse-ru">Пульс рынка и прогнозы</h2>
+          <p>«Пульс рынка» запрашивает историю продаж Steam по ID игры и публичному названию предмета через открытую вкладку площадки или публичный запрос без cookie. Изображения загружаются из Steam. Сводки сохраняются на устройстве и повторно используются в течение 15 минут. «Мой радар» читает сохранённый список. Предмет добавляется в него только по кнопке «В радар». Оценка ликвидности использует историю продаж Steam по запросу пользователя.</p>
+          <p>Для графика используются история цен Steam, объёмы продаж и доступные данные о заявках. Моделирование путей и проверка на истории выполняются на устройстве. Настройки графика, включая показ примеров путей, сохраняются в этом профиле Chrome.</p>
           <h2 id="section-9-ru">Оценка и режим стримера</h2>
           <p>USD — оценка по минимальным предложениям, а не гарантированная заявка или доход. При расчёте чистой суммы расширение вычитает 2% для CSFloat или 8% для Skinport и округляет комиссию вверх до цента за предмет, без комиссии вывода и надбавок за float, паттерн или вложения. Отсутствующие цены и непрочитанные хранилища остаются неизвестными. Режим стримера меняет только отображение: скрывает аккаунт, ID, личные имена предметов и суммы, сохраняя названия хранилищ. Он не анонимизирует сессию Steam и не защищает данные от инструментов разработчика.</p>
           <h2 id="section-10-ru">Радар, CSV и напоминания</h2>
