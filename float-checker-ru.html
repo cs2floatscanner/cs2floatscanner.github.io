@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка float и диапазонов износа скинов CS2 | CS2 Float Scanner</title>
+  <meta name="description" content="Проверь float скина CS2, узнай границы износа и доступные состояния. В каталоге 1 954 варианта. Ссылкой на результат можно поделиться без входа в Steam.">
+  <link rel="canonical" href="https://cs2floatscanner.github.io/float-checker-ru.html">
+  <link rel="alternate" hreflang="en" href="https://cs2floatscanner.github.io/float-checker.html">
+  <link rel="alternate" hreflang="ru" href="https://cs2floatscanner.github.io/float-checker-ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://cs2floatscanner.github.io/float-checker.html">
+  <meta property="og:title" content="Проверка float и диапазонов износа скинов CS2">
+  <meta property="og:description" content="Проверь float скина CS2, узнай границы износа и доступные состояния. В каталоге 1 954 варианта. Ссылкой на результат можно поделиться без входа в Steam.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cs2floatscanner.github.io/float-checker-ru.html">
+  <meta property="og:image" content="https://cs2floatscanner.github.io/assets/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=16-tools">
+  <link rel="stylesheet" href="float-checker.css">
+  <script defer src="float-ranges.js"></script>
+  <script defer src="float-checker.js"></script>
+</head>
+<body class="check">
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./?lang=ru"><img src="assets/mark.svg" width="35" height="35" alt="">CS2 Float Scanner</a>
+      <div class="actions">
+        <a class="back" href="./?lang=ru#demo">Демо расширения</a>
+        <nav class="langs" aria-label="Язык"><a lang="en" hreflang="en" href="float-checker.html">EN</a><a lang="ru" hreflang="ru" href="float-checker-ru.html" aria-current="page">RU</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Проверка float в CS2</h1>
+    <p class="lead">Введи float, чтобы узнать износ. Выбери скин из 1 954 вариантов и проверь, подходит ли ему это значение.</p>
+    <div class="workspace">
+      <section class="calculator" aria-label="Проверить float">
+        <noscript>Включи JavaScript для проверки. Таблица ниже доступна без него.</noscript>
+        <div class="fields">
+          <div class="search">
+            <label for="skin">Скин <span>по желанию</span></label>
+            <input id="skin" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list"
+              placeholder="Название на английском" autocomplete="off" spellcheck="false" maxlength="100" value="AK-47 | Redline">
+            <button type="button" id="clear" aria-label="Убрать скин">×</button>
+            <ul id="suggestions" role="listbox" aria-label="Подходящие скины" hidden></ul>
+          </div>
+          <div>
+            <label for="value">Значение float</label>
+            <input type="text" inputmode="decimal" id="value" maxlength="20" autocomplete="off" value="0.105" placeholder="0.105">
+          </div>
+        </div>
+        <div id="reading" role="status" aria-atomic="true">
+          <strong id="wear">Немного поношенное</strong>
+          <p id="reason">У AK-47 | Redline минимальный float 0,10.</p>
+        </div>
+        <div class="track">
+          <div class="limits" aria-hidden="true"><i></i><i></i></div>
+          <input id="slider" aria-label="Изменить float" type="range" min="0" max="1" step="0.0001" value="0.105">
+          <div class="bands" aria-hidden="true"><span style="--pos:3.5%">FN</span><span style="--pos:11%">MW</span><span style="--pos:26.5%">FT</span><span style="--pos:41.5%">WW</span><span style="--pos:72.5%">BS</span></div>
+        </div>
+        <div class="summary">
+          <div><small>Диапазон скина</small><strong id="range">0.10 – 0.70</strong></div>
+          <button id="copy" class="button" type="button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg><span>Ссылка на результат</span></button>
+        </div>
+        <input id="manual" readonly hidden aria-label="Скопируй ссылку на результат">
+        <span class="sr" id="copy-status" role="status"></span>
+      </section>
+      <aside class="install">
+        <div class="sample">
+          <img src="assets/items/neon-rider.png" width="512" height="384" alt="AK-47 | Neon Rider">
+          <span>Пример · Neon Rider <b>0.008142</b></span>
+        </div>
+        <h2>Смотри float в Steam</h2>
+        <p>CS2 Float Scanner показывает float и паттерн рядом с лотами. Задай фильтр по износу прямо на площадке.</p>
+        <a id="store" class="button primary" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig?hl=ru&amp;utm_source=cs2floatscanner.github.io&amp;utm_medium=referral&amp;utm_campaign=float_checker_ru" target="_blank" rel="noopener noreferrer">Добавить в Chrome <span aria-hidden="true">↗</span></a>
+        <small>Бесплатно для Chrome на компьютере</small>
+        <button type="button" id="send-desktop">Скопировать ссылку для компьютера</button>
+      </aside>
+    </div>
+    <div class="learn">
+      <section>
+        <h2>Границы износа в CS2</h2>
+        <table aria-label="Float по состоянию"><tbody><tr><th scope="row"><i class="c0"></i>FN</th><td>Прямо с завода</td><td>0.00 – 0.07</td></tr><tr><th scope="row"><i class="c1"></i>MW</th><td>Немного поношенное</td><td>0.07 – 0.15</td></tr><tr><th scope="row"><i class="c2"></i>FT</th><td>После полевых испытаний</td><td>0.15 – 0.38</td></tr><tr><th scope="row"><i class="c3"></i>WW</th><td>Поношенное</td><td>0.38 – 0.45</td></tr><tr><th scope="row"><i class="c4"></i>BS</th><td>Закалённое в боях</td><td>0.45 – 1.00</td></tr></tbody></table>
+        <p>Чем ниже float, тем меньше износ. С каждой границы начинается следующее состояние. Например, 0,07 уже относится к MW. Сверяй полное значение до округления.</p>
+      </section>
+      <section>
+        <h2>Примеры скинов</h2>
+        <div class="examples"><a href="#skin=AK-47%20%7C%20Redline&amp;float=0.105"><strong>AK-47 | Redline</strong><span>Минимум 0,10. Варианта «Прямо с завода» нет.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=AWP%20%7C%20Asiimov&amp;float=0.14"><strong>AWP | Asiimov</strong><span>Попробуй 0,14. Диапазон этой AWP начинается с 0,18.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=AK-47%20%7C%20Asiimov&amp;float=0.14"><strong>AK-47 | Asiimov</strong><span>Те же 0,14 подходят для AK. Его диапазон начинается с 0,05.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=%E2%98%85%20Karambit%20%7C%20Fade&amp;float=0.073"><strong>★ Karambit | Fade</strong><span>В диапазон от 0 до 0,08 попадают только FN и MW.</span><b aria-hidden="true">↗</b></a>
+</div>
+        <p>Границы зависят от окраски. Наличие конкретного экземпляра и цену проверяй на площадке Steam.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <nav>
+      <a href="./?lang=ru#demo">Демо сканера</a>
+      <a href="privacy-policy.html?lang=ru">Конфиденциальность</a>
+      <a href="https://github.com/ByMykel/CSGO-API/tree/c2d5de738ada5536a40479f164091281d254cc81">Каталог · ByMykel</a>
+      <a href="assets/CSGO-API-LICENSE.txt">MIT</a>
+    </nav>
+    <small>Проверка работает в браузере без входа в Steam.</small>
+  </footer>
+</body>
+</html>

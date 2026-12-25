@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cs2floatscanner.github.io/sitemap.xml

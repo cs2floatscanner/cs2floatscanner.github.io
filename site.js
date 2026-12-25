@@ -2,7 +2,7 @@
 const translations = {
   "en": {
     "homeTitle": "CS2 Float Scanner 1.16.0 — CS2 inventory, trades and Steam Market tools",
-    "metaDescription": "Inspect CS2 floats, review Steam trades and track profit after fees. Explore bulk listings, item protection, Market Pulse and price scenarios in the 1.16.0 preview.",
+    "metaDescription": "Check CS2 floats and paint seeds on Steam. Find trade-up inputs in your Storage Units, protect rare items and compare trades with the free Chrome extension.",
     "skip": "Skip to content",
     "nav": "Main navigation",
     "navHome": "Home",
@@ -40,6 +40,8 @@ const translations = {
     "demoPortfolio": "Portfolio",
     "demoMarketLabel": "Filter the example inventory by wear",
     "marketTitle": "Find the lowest float",
+    "checkOwnFloat": "Check a float for your skin →",
+    "floatChecker": "CS2 Float Checker",
     "marketHelp": "Lower float means less wear. Set a limit to see which skins match, then sort by float or price.",
     "demoFilter": "Float ≤ 0.07",
     "demoFound": "Showing {n} / 4",
@@ -70,10 +72,13 @@ const translations = {
     "week": "7 days",
     "month": "30 days",
     "day": "Day",
-    "preview": "1.16.0 preview",
+    "releaseVersion": "Version 1.16.0",
+    "releaseDate": "Released December 25, 2026 · version 1.16.0",
     "noAction": "This demo won’t send notifications or access your Steam account.",
     "featuresTitle": "Explore the tools",
-    "releaseStatus": "This is a preview of 1.16.0. Check the Chrome Web Store for the version available to install.",
+    "releaseStatus": "CS2 Float Scanner 1.16.0 is free for desktop Chrome.",
+    "copyForDesktop": "Copy link for desktop",
+    "linkCopied": "Link copied",
     "changesTitle": "What’s new",
     "updated": "Updated December 23, 2026 · version 1.16.0",
     "archive": "1.8.0 and earlier · archive in English",
@@ -162,7 +167,7 @@ const translations = {
   },
   "ru": {
     "homeTitle": "CS2 Float Scanner 1.16.0 — инвентарь CS2, обмены и торговая площадка Steam",
-    "metaDescription": "Проверяй float скинов CS2, сравнивай обмены и считай прибыль после комиссии. В обзоре 1.16.0 — массовая продажа, защита предметов, Пульс рынка и сценарии цен.",
+    "metaDescription": "Проверяй float и паттерны скинов CS2 в Steam. Ищи предметы для крафта в хранилищах, защищай редкие экземпляры и сравнивай обмены в бесплатном расширении для Chrome.",
     "skip": "К содержимому",
     "nav": "Основная навигация",
     "navHome": "Главная",
@@ -200,6 +205,8 @@ const translations = {
     "demoPortfolio": "Портфель",
     "demoMarketLabel": "Фильтр предметов по износу",
     "marketTitle": "Найди лучший float",
+    "checkOwnFloat": "Проверить float своего скина →",
+    "floatChecker": "Проверка float в CS2",
     "marketHelp": "Чем ниже float, тем меньше износ. Задай порог и отсортируй подходящие скины по float или цене.",
     "demoFilter": "Float ≤ 0,07",
     "demoFound": "Показано {n} / 4",
@@ -230,10 +237,13 @@ const translations = {
     "week": "7 дней",
     "month": "30 дней",
     "day": "День",
-    "preview": "Обзор 1.16.0",
+    "releaseVersion": "Версия 1.16.0",
+    "releaseDate": "Выпуск 25 декабря 2026 · версия 1.16.0",
     "noAction": "Демо не отправляет уведомлений и не запрашивает доступ к Steam.",
     "featuresTitle": "Возможности расширения",
-    "releaseStatus": "Здесь показаны возможности версии 1.16.0. Доступную для установки версию смотри в Chrome Web Store.",
+    "releaseStatus": "CS2 Float Scanner 1.16.0 доступен бесплатно в Chrome на компьютере.",
+    "copyForDesktop": "Скопировать ссылку для ПК",
+    "linkCopied": "Ссылка скопирована",
     "changesTitle": "Что нового",
     "updated": "Обновлено 23 декабря 2026 · версия 1.16.0",
     "archive": "1.8.0 и ранее · архив на английском",
@@ -396,7 +406,7 @@ const translations = {
     const words=translations[lang];
     doc.lang=lang;
     document.title=home?words.homeTitle:file==='privacy-policy.html'?words.policyTitle+' — CS2 Float Scanner':words.changelogTitle;
-    if(home)document.querySelector('meta[name="description"]').content=words.metaDescription;
+    if(home)for(const meta of document.querySelectorAll('meta[name="description"],meta[property="og:description"]'))meta.content=words.metaDescription;
     for(const node of document.querySelectorAll('[data-i18n]'))node.textContent=words[node.dataset.i18n];
     for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',words[node.dataset.label]);
     for(const node of document.querySelectorAll('[data-tip]'))node.title=words[node.dataset.tip];
@@ -410,10 +420,27 @@ const translations = {
     if(location.protocol!=='file:')history.replaceState(null,'',current);
     else if(move)location.replace(current.hash);
     if(move)document.getElementById(current.hash.slice(1))?.scrollIntoView();
+    const via=url.searchParams.get('via');
+    const source=['telegram','youtube','cs2directory','community'].includes(via)?via:null;
+    for(const link of document.querySelectorAll('a[data-i18n="checkOwnFloat"],a[data-i18n="floatChecker"]')) {
+      link.href=(lang==='ru'?'float-checker-ru.html':'float-checker.html')+(source?'?via='+source:'');
+    }
+    for(const link of document.querySelectorAll('a[href^="https://chromewebstore.google.com/detail/cs2-float-scanner/"]')) {
+      if(!home && !link.dataset.placement)continue;
+      const dest=new URL(link.href);
+      const placement=link.dataset.placement||(link.closest('.hero')?'home_hero':'home_nav');
+      dest.searchParams.set('hl',lang);
+      dest.searchParams.set('utm_source',source||'cs2floatscanner.github.io');
+      dest.searchParams.set('utm_medium','referral');
+      dest.searchParams.set('utm_campaign',placement+'_'+lang);
+      link.href=dest.href;
+    }
     for(const link of document.querySelectorAll('a[href]')) {
+      if(home && link.getAttribute('href').startsWith('#'))continue;
       const dest=new URL(link.href);
       if(dest.origin!==url.origin||!['http:','https:','file:'].includes(dest.protocol))continue;
       if(!['','index.html','privacy-policy.html','changelog.html'].includes(dest.pathname.split('/').pop()))continue;
+      if(source && !dest.pathname.endsWith('privacy-policy.html'))dest.searchParams.set('via',source);
       if(dest.protocol==='file:'){
         if(dest.pathname.endsWith('/'))dest.pathname+='index.html';
         if(dest.pathname===url.pathname&&dest.hash)continue;

@@ -10,19 +10,19 @@
   <link rel="alternate icon" href="icon48.png">
   <link rel="preload" href="assets/fonts/Inter-variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/items/neon-rider.png" as="image">
-  <meta name="description" content="Inspect CS2 floats, review Steam trades and track profit after fees. Explore bulk listings, item protection, Market Pulse and price scenarios in the 1.16.0 preview.">
+  <meta name="description" content="Check CS2 floats and paint seeds on Steam. Find trade-up inputs in your Storage Units, protect rare items and compare trades with the free Chrome extension.">
   <meta property="og:title" content="CS2 Float Scanner">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cs2floatscanner.github.io/">
-  <meta property="og:description" content="Inspect CS2 floats, review Steam trades and track profit after fees. Explore bulk listings, item protection, Market Pulse and price scenarios in the 1.16.0 preview.">
+  <meta property="og:description" content="Check CS2 floats and paint seeds on Steam. Find trade-up inputs in your Storage Units, protect rare items and compare trades with the free Chrome extension.">
   <meta property="og:image" content="https://cs2floatscanner.github.io/assets/social.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CS2 Float Scanner showing float and pattern seed on a Neon Rider skin">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="site.css?v=16-tools">
-  <script defer src="site.js?v=16-tools"></script>
-  <script defer src="site-demo.js?v=16-tools"></script>
+  <link rel="stylesheet" href="site.css?v=16-live">
+  <script defer src="site.js?v=16-live"></script>
+  <script defer src="site-demo.js?v=16-live"></script>
 </head>
 <body class="home">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -106,6 +106,7 @@
             <p data-i18n="marketHelp">Lower float means less wear. Set a limit to see which skins match, then sort by float or price.</p>
             <button type="button" class="button filter-btn" id="demo-filter" aria-pressed="false"><svg class="icon i-filter " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M6 12h12m-9 6h6"/></svg><span data-i18n="demoFilter">Float ≤ 0.07</span><svg class="icon i-check " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></button>
             <small id="demo-found" role="status">Showing 4 / 4</small>
+            <a class="checker-link" href="float-checker.html" data-i18n="checkOwnFloat">Check a float for your skin →</a>
           </div>
           <div class="tool-content market-sample"><div class="row row-head">
             <span data-i18n="item">Skin</span>
@@ -209,7 +210,7 @@
           <button type="button" data-topic="storage" id="topic-storage" aria-pressed="false" aria-controls="example-storage"><svg class="icon i-storage" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.7 7.2V17L12 22l9.3-5V7.2L12 2ZM2.7 7.2 12 12.4l9.3-5.2M12 12.4V22M7.5 4.5 17 9.6v3.2"/></svg><span data-i18n="topicStorage">Storage & trade-ups</span><svg class="icon i-next" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
         </div>
         <div class="release-showcase">
-          <div class="release-meta"><span data-i18n="preview">1.16.0 preview</span><span data-i18n="demoNote">Sample data</span></div>
+          <div class="release-meta"><span data-i18n="releaseVersion">Version 1.16.0</span><span data-i18n="demoNote">Sample data</span></div>
           <div class="release-example" id="example-profit" role="group" aria-labelledby="topic-profit">
             <h3 data-i18n="profitHeading">What price covers your costs?</h3>
             <p data-i18n="profitStory">Move the slider to see the buyer price for your target. This example adds Steam and CS2 fees of 5% and 10% to your proceeds. In Portfolio you can import purchases and set profit alerts.</p>
@@ -269,6 +270,12 @@
                 <div class="contract-slots" aria-hidden="true"><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-check" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></i><i><svg class="icon i-storage" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.7 7.2V17L12 22l9.3-5V7.2L12 2ZM2.7 7.2 12 12.4l9.3-5.2M12 12.4V22M7.5 4.5 17 9.6v3.2"/></svg></i><i><svg class="icon i-storage" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.7 7.2V17L12 22l9.3-5V7.2L12 2ZM2.7 7.2 12 12.4l9.3-5.2M12 12.4V22M7.5 4.5 17 9.6v3.2"/></svg></i><i><svg class="icon i-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-8-8v16"/></svg></i></div>
                 <div class="release-stats"><div><span data-i18n="included">In contract</span><b>7</b></div><div><span data-i18n="found">Found on account</span><b>2</b></div><div><span data-i18n="missing">Still needed</span><b>1</b></div></div>
             </div>
+          </div>
+          <div class="release-note">
+            <span data-i18n="releaseStatus">CS2 Float Scanner 1.16.0 is free for desktop Chrome.</span>
+            <a class="button primary" data-placement="release_profit" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><span data-i18n="install">Add to Chrome</span><span class="phone" data-i18n="store">Chrome Web Store</span> <span aria-hidden="true">↗</span></a>
+            <button type="button" id="release-copy" class="button phone" aria-live="polite" data-i18n="copyForDesktop">Copy link for desktop</button>
+            <input id="release-manual" class="phone" type="text" readonly hidden data-label="copyForDesktop" aria-label="Copy link for desktop">
           </div>
         </div>
       </div>
@@ -337,7 +344,6 @@
           <p data-i18n="compactSettingsText">Choose from 10 scanner languages, light and dark themes and different float precision levels. Streamer mode hides your account details, IDs and totals. Storage Unit names stay visible.</p><a href="privacy-policy.html"><span data-i18n="privacyLink">Privacy</span><svg class="icon i-arrow " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
         </details>
       </div>
-      <p class="release-note"><svg class="icon i-info " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-5m0-4v.1"/></svg><span data-i18n="releaseStatus">This is a preview of 1.16.0. Check the Chrome Web Store for the version available to install.</span></p>
     </section>
     <section id="community">
       <div class="wrap community-row">
@@ -354,6 +360,7 @@
     <div><a class="brand" href="./"><img src="assets/mark.svg" width="38" height="38" alt="">CS2 Float Scanner</a><small>© 2026</small></div>
     <nav>
       <a href="changelog.html" data-i18n="navChanges">Changelog</a>
+      <a href="float-checker.html" data-i18n="floatChecker">CS2 Float Checker</a>
       <a href="privacy-policy.html" data-i18n="privacyLink">Privacy</a>
       <a href="mailto:cs2floatscanner@gmail.com" data-i18n="contact">Contact</a>
 

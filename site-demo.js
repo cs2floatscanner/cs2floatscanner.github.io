@@ -175,16 +175,56 @@
   for(const button of all('[data-period]'))button.onclick=()=>{period=Number(button.dataset.period);draw();};
 
   const topics=all('[data-topic]');
-  function showExample(button){
+  const releaseInstall=document.querySelector('.release-note a[data-placement]');
+  const copyLink=$('release-copy'),manualLink=$('release-manual');
+  let releaseTimer;
+  function resetCopy(){
+    clearTimeout(releaseTimer);
+    manualLink.hidden=true;
+    copyLink.textContent=translations[document.documentElement.lang].copyForDesktop;
+  }
+  copyLink.onclick=async()=>{
+    const original=releaseInstall.href;
+    const target=new URL(original);
+    target.searchParams.set('utm_campaign',target.searchParams.get('utm_campaign')+'_desktop');
+    resetCopy();
+    try {
+      await navigator.clipboard.writeText(target.href);
+      if(original!==releaseInstall.href)return;
+      copyLink.textContent=words.linkCopied;
+      releaseTimer=setTimeout(resetCopy,1800);
+    } catch {
+      if(original!==releaseInstall.href)return;
+      manualLink.value=target.href;
+      manualLink.hidden=false;
+      manualLink.focus();
+      manualLink.select();
+    }
+  };
+  function showExample(button,interactive=true){
     if(button.getAttribute('aria-pressed')==='true')return;
+    resetCopy();
     for(const topic of topics){
       const active=topic===button;
       topic.setAttribute('aria-pressed',String(active));
       const panel=$(topic.getAttribute('aria-controls'));
       panel.hidden=!active;
-      if(active)animate(panel,[{opacity:.5,transform:'translateY(3px)'},{opacity:1,transform:'none'}],155);
+      if(active&&interactive)animate(panel,[{opacity:.5,transform:'translateY(3px)'},{opacity:1,transform:'none'}],155);
+    }
+    const url=new URL(releaseInstall.href);
+    releaseInstall.dataset.placement='release_'+button.dataset.topic;
+    url.searchParams.set('utm_campaign',releaseInstall.dataset.placement+'_'+document.documentElement.lang);
+    releaseInstall.href=url.href;
+    if(interactive&&location.protocol!=='file:'){
+      const current=new URL(location.href);
+      current.searchParams.set('tool',button.dataset.topic);
+      current.hash='update';
+      window.history.replaceState(null,'',current);
     }
   }
+  const requested=new URL(location.href).searchParams.get('tool');
+  const entry=topics.find(button=>button.dataset.topic===requested);
+  if(entry)showExample(entry,false);
   topics.forEach((button,index)=>{
     button.addEventListener('click',()=>showExample(button));
     button.addEventListener('keydown',event=>{
@@ -210,6 +250,7 @@
   function render(){
     const lang=document.documentElement.lang;
     words=translations[lang];
+    resetCopy();
     currency=new Intl.NumberFormat(lang==='ru'?'ru-RU':'en-US',{style:'currency',currency:'USD'});
     const release=document.querySelector('[data-release-link]');
     release.hash='release-1-16-'+lang;

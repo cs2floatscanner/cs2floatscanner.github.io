@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS2 Float Checker &amp; Skin Wear Ranges | CS2 Float Scanner</title>
+  <meta name="description" content="Check a CS2 float against 1,954 skin ranges. Find the minimum and maximum wear, see which conditions are possible and share a result without signing in.">
+  <link rel="canonical" href="https://cs2floatscanner.github.io/float-checker.html">
+  <link rel="alternate" hreflang="en" href="https://cs2floatscanner.github.io/float-checker.html">
+  <link rel="alternate" hreflang="ru" href="https://cs2floatscanner.github.io/float-checker-ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://cs2floatscanner.github.io/float-checker.html">
+  <meta property="og:title" content="CS2 Float Checker &amp; Skin Wear Ranges">
+  <meta property="og:description" content="Check a CS2 float against 1,954 skin ranges. Find the minimum and maximum wear, see which conditions are possible and share a result without signing in.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cs2floatscanner.github.io/float-checker.html">
+  <meta property="og:image" content="https://cs2floatscanner.github.io/assets/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=16-tools">
+  <link rel="stylesheet" href="float-checker.css">
+  <script defer src="float-ranges.js"></script>
+  <script defer src="float-checker.js"></script>
+</head>
+<body class="check">
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./?lang=en"><img src="assets/mark.svg" width="35" height="35" alt="">CS2 Float Scanner</a>
+      <div class="actions">
+        <a class="back" href="./?lang=en#demo">Try the extension demo</a>
+        <nav class="langs" aria-label="Language"><a lang="en" hreflang="en" href="float-checker.html" aria-current="page">EN</a><a lang="ru" hreflang="ru" href="float-checker-ru.html">RU</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>CS2 Float Checker</h1>
+    <p class="lead">Enter a float to check wear. Choose one of 1,954 finishes to see if the value fits.</p>
+    <div class="workspace">
+      <section class="calculator" aria-label="Check a float">
+        <noscript>Enable JavaScript to check your own values. The chart below also works offline.</noscript>
+        <div class="fields">
+          <div class="search">
+            <label for="skin">Skin <span>optional</span></label>
+            <input id="skin" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list"
+              placeholder="Search by name" autocomplete="off" spellcheck="false" maxlength="100" value="AK-47 | Redline">
+            <button type="button" id="clear" aria-label="Clear skin">×</button>
+            <ul id="suggestions" role="listbox" aria-label="Matching skins" hidden></ul>
+          </div>
+          <div>
+            <label for="value">Float value</label>
+            <input type="text" inputmode="decimal" id="value" maxlength="20" autocomplete="off" value="0.105" placeholder="0.105">
+          </div>
+        </div>
+        <div id="reading" role="status" aria-atomic="true">
+          <strong id="wear">Minimal Wear</strong>
+          <p id="reason">AK-47 | Redline starts at 0.10.</p>
+        </div>
+        <div class="track">
+          <div class="limits" aria-hidden="true"><i></i><i></i></div>
+          <input id="slider" aria-label="Adjust float" type="range" min="0" max="1" step="0.0001" value="0.105">
+          <div class="bands" aria-hidden="true"><span style="--pos:3.5%">FN</span><span style="--pos:11%">MW</span><span style="--pos:26.5%">FT</span><span style="--pos:41.5%">WW</span><span style="--pos:72.5%">BS</span></div>
+        </div>
+        <div class="summary">
+          <div><small>Skin range</small><strong id="range">0.10 – 0.70</strong></div>
+          <button id="copy" class="button" type="button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg><span>Copy result link</span></button>
+        </div>
+        <input id="manual" readonly hidden aria-label="Copy this result link">
+        <span class="sr" id="copy-status" role="status"></span>
+      </section>
+      <aside class="install">
+        <div class="sample">
+          <img src="assets/items/neon-rider.png" width="512" height="384" alt="AK-47 | Neon Rider">
+          <span>Example · Neon Rider <b>0.008142</b></span>
+        </div>
+        <h2>See floats on Steam</h2>
+        <p>CS2 Float Scanner shows float and paint seed next to listings. Filter by wear without copying numbers.</p>
+        <a id="store" class="button primary" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig?hl=en&amp;utm_source=cs2floatscanner.github.io&amp;utm_medium=referral&amp;utm_campaign=float_checker_en" target="_blank" rel="noopener noreferrer">Add to Chrome <span aria-hidden="true">↗</span></a>
+        <small>Free for desktop Chrome</small>
+        <button type="button" id="send-desktop">Copy the extension link for desktop</button>
+      </aside>
+    </div>
+    <div class="learn">
+      <section>
+        <h2>CS2 wear ranges</h2>
+        <table aria-label="Float by exterior"><tbody><tr><th scope="row"><i class="c0"></i>FN</th><td>Factory New</td><td>0.00 – 0.07</td></tr><tr><th scope="row"><i class="c1"></i>MW</th><td>Minimal Wear</td><td>0.07 – 0.15</td></tr><tr><th scope="row"><i class="c2"></i>FT</th><td>Field-Tested</td><td>0.15 – 0.38</td></tr><tr><th scope="row"><i class="c3"></i>WW</th><td>Well-Worn</td><td>0.38 – 0.45</td></tr><tr><th scope="row"><i class="c4"></i>BS</th><td>Battle-Scarred</td><td>0.45 – 1.00</td></tr></tbody></table>
+        <p>Lower float means less wear. Each boundary starts the next grade, so 0.07 is Minimal Wear. Near a boundary, check the full value before rounding.</p>
+      </section>
+      <section>
+        <h2>Try a skin</h2>
+        <div class="examples"><a href="#skin=AK-47%20%7C%20Redline&amp;float=0.105"><strong>AK-47 | Redline</strong><span>Starts at 0.10. Factory New is out of range.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=AWP%20%7C%20Asiimov&amp;float=0.14"><strong>AWP | Asiimov</strong><span>Try 0.14. The lowest possible wear starts at 0.18.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=AK-47%20%7C%20Asiimov&amp;float=0.14"><strong>AK-47 | Asiimov</strong><span>The same 0.14 fits the AK. Its range starts at 0.05.</span><b aria-hidden="true">↗</b></a>
+<a href="#skin=%E2%98%85%20Karambit%20%7C%20Fade&amp;float=0.073"><strong>★ Karambit | Fade</strong><span>Only Factory New and Minimal Wear fit its 0–0.08 range.</span><b aria-hidden="true">↗</b></a>
+</div>
+        <p>Ranges describe the finish. They don’t show which copies are currently listed or how much they cost.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <nav>
+      <a href="./?lang=en#demo">Scanner demo</a>
+      <a href="privacy-policy.html?lang=en">Privacy</a>
+      <a href="https://github.com/ByMykel/CSGO-API/tree/c2d5de738ada5536a40479f164091281d254cc81">Catalog · ByMykel</a>
+      <a href="assets/CSGO-API-LICENSE.txt">MIT</a>
+    </nav>
+    <small>Works in your browser. No Steam sign-in.</small>
+  </footer>
+</body>
+</html>
