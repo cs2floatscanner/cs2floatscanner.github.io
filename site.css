@@ -137,7 +137,8 @@ h3 {font-size:clamp(23px,2.05vw,30px);line-height:1.17;letter-spacing:-.035em;fo
 .tool-copy .button {margin-top:24px;min-height:43px;padding-inline:15px;font-size:14px;border-radius:8px}
 .tool-copy small {color:var(--muted);font-size:13px}
 .tool-copy .checker-link {display:block;width:fit-content;color:var(--mint);font-size:14px;font-weight:570;padding:11px 0;margin-top:7px;text-underline-offset:4px}
-@media (hover:hover) and (pointer:fine) {.checker-link:hover {text-decoration:underline}}
+.tool-copy .prisma-link {display:block;width:fit-content;color:var(--mint);font-size:14px;font-weight:570;padding:10px 0;text-underline-offset:4px}
+@media (hover:hover) and (pointer:fine) {.checker-link:hover,.prisma-link:hover {text-decoration:underline}}
 #demo-found,#demo-coverage {display:inline-block;margin-left:12px;vertical-align:middle;margin-top:22px;font-variant-numeric:tabular-nums}
 .filter-btn {background:#24303b;vertical-align:middle}
 .filter-btn .i-check,.filter-btn[aria-pressed=true] .i-filter {display:none}

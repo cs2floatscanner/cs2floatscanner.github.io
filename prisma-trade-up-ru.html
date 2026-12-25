@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор крафта Prisma | CS2 Float Scanner</title>
+  <meta name="description" content="Введи float девяти MP7 Mischief. Сравни пределы для семи вариантов десятого предмета и износ пяти возможных результатов крафта Prisma.">
+  <link rel="canonical" href="https://cs2floatscanner.github.io/prisma-trade-up-ru.html">
+  <link rel="alternate" hreflang="en" href="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <link rel="alternate" hreflang="ru" href="https://cs2floatscanner.github.io/prisma-trade-up-ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <meta property="og:title" content="Калькулятор крафта Prisma | CS2 Float Scanner">
+  <meta property="og:description" content="Введи float девяти MP7 Mischief. Сравни пределы для семи вариантов десятого предмета и износ пяти возможных результатов крафта Prisma.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cs2floatscanner.github.io/prisma-trade-up-ru.html">
+  <meta property="og:image" content="https://cs2floatscanner.github.io/assets/prisma-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=16-prisma">
+  <link rel="stylesheet" href="prisma.css">
+  <script src="prisma.js" defer></script>
+</head>
+<body class="prisma">
+  <a class="skip" href="#main">К расчёту</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand via" href="./?lang=ru"><img src="assets/mark.svg" width="35" height="35" alt="">CS2 Float Scanner</a>
+      <div class="actions">
+        <a class="back via" href="float-checker-ru.html">Проверка float</a>
+        <nav class="langs" aria-label="Язык"><a lang="en" hreflang="en" href="prisma-trade-up.html">EN</a><a lang="ru" hreflang="ru" href="prisma-trade-up-ru.html" aria-current="page">RU</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="heading">
+      <div>
+        <h1>Калькулятор крафта Prisma</h1>
+        <p>Возьми девять MP7 Mischief и подбери десятый скин так, чтобы любой из пяти результатов был «Прямо с завода» (FN).</p>
+      </div>
+      <img src="assets/items/prisma.png" width="256" height="198" alt="">
+    </div>
+    <noscript>В примере средний float равен 0,162. Чтобы подставить свои значения, включи JavaScript.</noscript>
+    <div class="board">
+      <div class="entry">
+        <div class="line">
+          <h2>Девять MP7 Mischief</h2>
+          <button id="reset" type="button">Сбросить</button>
+        </div>
+        <div class="switch" role="group" aria-label="Способ ввода">
+          <button type="button" id="single" aria-pressed="true">Средний float</button>
+          <button type="button" id="multi" aria-pressed="false">Девять значений</button>
+        </div>
+        <div id="average">
+          <label class="sr" for="avg">Средний float девяти MP7 Mischief</label>
+          <input autocomplete="off" inputmode="decimal" maxlength="16" id="avg" aria-describedby="hint error" value="0,162">
+          <p id="hint" class="hint">Диапазон MP7 Mischief &nbsp;0,10 – 1,00</p>
+        </div>
+        <div id="individual" hidden>
+          <label class="sr" for="values">Девять значений через пробел или с новой строки</label>
+          <textarea rows="3" spellcheck="false" maxlength="256" id="values" aria-describedby="paste-hint error"></textarea>
+          <p id="paste-hint" class="hint">Введи девять чисел через пробел или с новой строки.</p>
+        </div>
+        <p id="error" hidden role="alert"></p>
+        <section id="comparison" aria-live="polite" aria-atomic="true">
+          <h3>Если выпадет AWP Atheris</h3>
+          <p class="hint">Меняется только десятый предмет.</p>
+          <div class="compare">
+            <div><b>MP7 Mischief</b><small>0,160 · FT</small><strong id="a">0,068667</strong><span id="ga">Прямо с завода</span></div>
+            <div><b>FAMAS Crypsis</b><small>0,050 · FN</small><strong id="b">0,071091</strong><span id="gb">Немного поношенное</span></div>
+          </div>
+        </section>
+        <button id="copy" type="button" class="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg>
+          <span>Скопировать ссылку на расчёт</span>
+        </button>
+        <input id="manual" readonly hidden aria-label="Ссылка на расчёт">
+        <span class="sr" role="status" id="status"></span>
+      </div>
+      <section class="limits">
+        <h2>Пороги для десятого скина</h2>
+        <p id="info">Нужен float строго ниже порога в последней колонке.</p>
+        <table id="slots" aria-label="Пороги float для результата FN">
+          <thead><tr><th>Скин</th><th>Диапазон</th><th>Строго ниже</th></tr></thead>
+          <tbody><tr data-min="0.1" data-max="1"><th scope="row">MP7 Mischief</th><td>0,10 – 1,00</td><td>&lt; 0,172</td></tr>
+<tr data-min="0" data-max="0.55"><th scope="row">FAMAS Crypsis</th><td>0,00 – 0,55</td><td>&lt; 0,044</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">AK-47 Uncharted</th><td>0,00 – 0,75</td><td>&lt; 0,060</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">Galil AR Akoben</th><td>0,00 – 0,75</td><td>&lt; 0,060</td></tr>
+<tr data-min="0" data-max="1"><th scope="row">MAC-10 Whitefish</th><td>0,00 – 1,00</td><td>&lt; 0,080</td></tr>
+<tr data-min="0" data-max="0.7"><th scope="row">P250 Verdigris</th><td>0,00 – 0,70</td><td>&lt; 0,056</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">P90 Off World</th><td>0,00 – 0,75</td><td>&lt; 0,060</td></tr>
+</tbody>
+        </table>
+        <p id="margin" class="hint">Бери полные значения с небольшим запасом. Все скины должны подходить для крафта и иметь одинаковый статус StatTrak.</p>
+      </section>
+    </div>
+    <details id="outcomes">
+      <summary>Сравнить пять возможных результатов</summary>
+      <p>Выпадет один предмет. Таблица показывает расчётный износ при замене десятого скина в примере.</p>
+      <table aria-label="Варианты результата">
+        <thead><tr><th>Результат</th><th>MP7 · 0,160</th><th>FAMAS · 0,050</th></tr></thead>
+        <tbody><tr data-max="1"><th scope="row">AWP Atheris</th><td></td><td></td></tr><tr data-max="1"><th scope="row">MP5-SD Gauss</th><td></td><td></td></tr><tr data-max="0.9"><th scope="row">Desert Eagle Light Rail</th><td></td><td></td></tr><tr data-max="0.8"><th scope="row">Tec-9 Bamboozle</th><td></td><td></td></tr><tr data-max="0.4"><th scope="row">UMP-45 Moonrise</th><td></td><td></td></tr></tbody>
+      </table>
+    </details>
+    <details id="formula">
+      <summary>Почему MP7 после полевых испытаний может дать лучший результат, чем FAMAS прямо с завода?</summary>
+      <p>Для каждого скина учитывается положение float в его диапазоне. MP7 с 0,160 прошёл 6,67% диапазона от 0,10 до 1,00. FAMAS с 0,050 прошёл 9,09% диапазона от 0 до 0,55.</p>
+      <p>Для девяти Mischief со средним A нормализованный float десятого скина должен быть меньше 1,70 − 10 × A. Умножь этот порог на ширину диапазона последнего скина и прибавь его минимум. Самое строгое ограничение задают Atheris и Gauss с диапазоном 0–1.</p>
+      <p>Если все десять скинов — MP7 Mischief, их среднее должно быть меньше 0,163. Модель сообщества оценивает износ. Какой предмет выпадет, она не предсказывает.</p>
+      <a href="https://cs2.sh/guides/cs2-trade-up-calculator-python">Метод расчёта ↗</a>
+    </details>
+    <aside>
+      <div><h2>Найди подходящие скины в Steam</h2>
+        <p>CS2 Float Scanner фильтрует лоты по износу и помогает найти скины для крафта в инвентаре и загруженных хранилищах.</p></div>
+      <div class="download">
+        <a id="store" class="button primary" target="_blank" rel="noopener noreferrer" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig?hl=ru&amp;utm_source=cs2floatscanner.github.io&amp;utm_medium=referral&amp;utm_campaign=prisma_ru">Добавить в Chrome ↗</a>
+        <button id="desktop" type="button">Скопировать ссылку для ПК</button>
+        <input id="manual-store" readonly hidden aria-label="Ссылка на магазин">
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap footer">
+    <nav>
+      <a class="via" href="float-checker-ru.html">Проверка float</a>
+      <a class="via" href="./?lang=ru#demo">Демо сканера</a>
+      <a href="privacy-policy.html?lang=ru">Конфиденциальность</a>
+      <a href="assets/CSGO-API-LICENSE.txt">ByMykel · MIT</a>
+    </nav>
+    <small>Расчёт в браузере без входа в Steam.</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prisma trade-up calculator | CS2 Float Scanner</title>
+  <meta name="description" content="Use nine MP7 Mischiefs to find the float limit for each of the seven final Prisma inputs. Preview all five outcomes in your browser.">
+  <link rel="canonical" href="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <link rel="alternate" hreflang="en" href="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <link rel="alternate" hreflang="ru" href="https://cs2floatscanner.github.io/prisma-trade-up-ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <meta property="og:title" content="Prisma trade-up calculator | CS2 Float Scanner">
+  <meta property="og:description" content="Use nine MP7 Mischiefs to find the float limit for each of the seven final Prisma inputs. Preview all five outcomes in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cs2floatscanner.github.io/prisma-trade-up.html">
+  <meta property="og:image" content="https://cs2floatscanner.github.io/assets/prisma-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=16-prisma">
+  <link rel="stylesheet" href="prisma.css">
+  <script src="prisma.js" defer></script>
+</head>
+<body class="prisma">
+  <a class="skip" href="#main">Skip to calculator</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand via" href="./?lang=en"><img src="assets/mark.svg" width="35" height="35" alt="">CS2 Float Scanner</a>
+      <div class="actions">
+        <a class="back via" href="float-checker.html">Float checker</a>
+        <nav class="langs" aria-label="Language"><a lang="en" hreflang="en" href="prisma-trade-up.html" aria-current="page">EN</a><a lang="ru" hreflang="ru" href="prisma-trade-up-ru.html">RU</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="heading">
+      <div>
+        <h1>Prisma trade-up calculator</h1>
+        <p>Start with nine MP7 Mischiefs. Find a tenth skin that keeps all five possible results Factory New.</p>
+      </div>
+      <img src="assets/items/prisma.png" width="256" height="198" alt="">
+    </div>
+    <noscript>This example uses an average of 0.162. Enable JavaScript for custom floats.</noscript>
+    <div class="board">
+      <div class="entry">
+        <div class="line">
+          <h2>Your nine MP7s</h2>
+          <button id="reset" type="button">Reset example</button>
+        </div>
+        <div class="switch" role="group" aria-label="Input mode">
+          <button type="button" id="single" aria-pressed="true">Average float</button>
+          <button type="button" id="multi" aria-pressed="false">Nine floats</button>
+        </div>
+        <div id="average">
+          <label class="sr" for="avg">Mean wear of nine MP7 Mischiefs</label>
+          <input autocomplete="off" inputmode="decimal" maxlength="16" id="avg" aria-describedby="hint error" value="0.162">
+          <p id="hint" class="hint">MP7 Mischief range &nbsp;0.10 – 1.00</p>
+        </div>
+        <div id="individual" hidden>
+          <label class="sr" for="values">Nine floats, one per line or separated by spaces</label>
+          <textarea rows="3" spellcheck="false" maxlength="256" id="values" aria-describedby="paste-hint error"></textarea>
+          <p id="paste-hint" class="hint">Separate nine floats with spaces or line breaks.</p>
+        </div>
+        <p id="error" hidden role="alert"></p>
+        <section id="comparison" aria-live="polite" aria-atomic="true">
+          <h3>If you roll an AWP Atheris</h3>
+          <p class="hint">Only the tenth input changes.</p>
+          <div class="compare">
+            <div><b>MP7 Mischief</b><small>0.160 · FT</small><strong id="a">0.068667</strong><span id="ga">Factory New</span></div>
+            <div><b>FAMAS Crypsis</b><small>0.050 · FN</small><strong id="b">0.071091</strong><span id="gb">Minimal Wear</span></div>
+          </div>
+        </section>
+        <button id="copy" type="button" class="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg>
+          <span>Copy result link</span>
+        </button>
+        <input id="manual" readonly hidden aria-label="Copy result link">
+        <span class="sr" role="status" id="status"></span>
+      </div>
+      <section class="limits">
+        <h2>Float limits for slot 10</h2>
+        <p id="info">Choose a float strictly below the limit in the last column.</p>
+        <table id="slots" aria-label="Float cutoffs for Factory New outcomes">
+          <thead><tr><th>Final input</th><th>Range</th><th>Stay below</th></tr></thead>
+          <tbody><tr data-min="0.1" data-max="1"><th scope="row">MP7 Mischief</th><td>0.10 – 1.00</td><td>&lt; 0.172</td></tr>
+<tr data-min="0" data-max="0.55"><th scope="row">FAMAS Crypsis</th><td>0.00 – 0.55</td><td>&lt; 0.044</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">AK-47 Uncharted</th><td>0.00 – 0.75</td><td>&lt; 0.060</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">Galil AR Akoben</th><td>0.00 – 0.75</td><td>&lt; 0.060</td></tr>
+<tr data-min="0" data-max="1"><th scope="row">MAC-10 Whitefish</th><td>0.00 – 1.00</td><td>&lt; 0.080</td></tr>
+<tr data-min="0" data-max="0.7"><th scope="row">P250 Verdigris</th><td>0.00 – 0.70</td><td>&lt; 0.056</td></tr>
+<tr data-min="0" data-max="0.75"><th scope="row">P90 Off World</th><td>0.00 – 0.75</td><td>&lt; 0.060</td></tr>
+</tbody>
+        </table>
+        <p id="margin" class="hint">Use full precision and leave a small margin. All inputs must be eligible and have matching StatTrak status.</p>
+      </section>
+    </div>
+    <details id="outcomes">
+      <summary>Compare all five possible outcomes</summary>
+      <p>The contract rolls one skin. These float estimates show how the two example inputs affect its wear.</p>
+      <table aria-label="Possible outputs">
+        <thead><tr><th>Result</th><th>MP7 · 0.160</th><th>FAMAS · 0.050</th></tr></thead>
+        <tbody><tr data-max="1"><th scope="row">AWP Atheris</th><td></td><td></td></tr><tr data-max="1"><th scope="row">MP5-SD Gauss</th><td></td><td></td></tr><tr data-max="0.9"><th scope="row">Desert Eagle Light Rail</th><td></td><td></td></tr><tr data-max="0.8"><th scope="row">Tec-9 Bamboozle</th><td></td><td></td></tr><tr data-max="0.4"><th scope="row">UMP-45 Moonrise</th><td></td><td></td></tr></tbody>
+      </table>
+    </details>
+    <details id="formula">
+      <summary>Why can a Field-Tested MP7 beat a Factory New FAMAS?</summary>
+      <p>Each float is measured relative to its skin’s range. The MP7 at 0.160 is 6.67% into its 0.10–1.00 range. The FAMAS at 0.050 is 9.09% into its 0–0.55 range.</p>
+      <p>For nine Mischiefs with average A, the tenth input must have an adjusted float below 1.70 − 10 × A. Multiply that number by the final skin’s range width and add its minimum. The Atheris and Gauss both span 0–1 and set the tightest limit.</p>
+      <p>With ten MP7 Mischiefs, keep their average below 0.163. The community model estimates wear. It cannot predict which item will drop.</p>
+      <a href="https://cs2.sh/guides/cs2-trade-up-calculator-python">Calculation method ↗</a>
+    </details>
+    <aside>
+      <div><h2>Find matching floats on Steam</h2>
+        <p>CS2 Float Scanner filters listings by wear and helps find trade-up inputs in your inventory and loaded Storage Units.</p></div>
+      <div class="download">
+        <a id="store" class="button primary" target="_blank" rel="noopener noreferrer" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig?hl=en&amp;utm_source=cs2floatscanner.github.io&amp;utm_medium=referral&amp;utm_campaign=prisma_en">Add to Chrome ↗</a>
+        <button id="desktop" type="button">Copy link for desktop</button>
+        <input id="manual-store" readonly hidden aria-label="Store link">
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap footer">
+    <nav>
+      <a class="via" href="float-checker.html">Float checker</a>
+      <a class="via" href="./?lang=en#demo">Scanner demo</a>
+      <a href="privacy-policy.html?lang=en">Privacy</a>
+      <a href="assets/CSGO-API-LICENSE.txt">ByMykel · MIT</a>
+    </nav>
+    <small>Local calculation. No Steam login required.</small>
+  </footer>
+</body>
+</html>

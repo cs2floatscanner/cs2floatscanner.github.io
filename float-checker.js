@@ -5,11 +5,11 @@
   const ru = document.documentElement.lang === 'ru';
   const t = (en, translated) => ru ? translated : en;
   const via = new URL(location.href).searchParams.get('via');
-  if (['telegram','youtube','cs2directory','community'].includes(via)) {
+  if (['telegram','youtube','cs2directory','community','reddit'].includes(via)) {
     const target = new URL($('store').href);
     target.searchParams.set('utm_source',via);
     $('store').href = target.href;
-    for (const link of document.querySelectorAll('.langs a')) link.search = '?via='+via;
+    for (const link of document.querySelectorAll('.langs a, .prisma-link')) link.search = '?via='+via;
   }
   const bands = [0, .07, .15, .38, .45, 1];
   const names = t(['Factory New', 'Minimal Wear', 'Field-Tested', 'Well-Worn', 'Battle-Scarred'],

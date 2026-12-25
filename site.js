@@ -42,6 +42,8 @@ const translations = {
     "marketTitle": "Find the lowest float",
     "checkOwnFloat": "Check a float for your skin →",
     "floatChecker": "CS2 Float Checker",
+    "prismaCalculator": "Prisma trade-up calculator",
+    "tryPrisma": "Calculate a Prisma trade-up →",
     "marketHelp": "Lower float means less wear. Set a limit to see which skins match, then sort by float or price.",
     "demoFilter": "Float ≤ 0.07",
     "demoFound": "Showing {n} / 4",
@@ -207,6 +209,8 @@ const translations = {
     "marketTitle": "Найди лучший float",
     "checkOwnFloat": "Проверить float своего скина →",
     "floatChecker": "Проверка float в CS2",
+    "prismaCalculator": "Калькулятор крафта Prisma",
+    "tryPrisma": "Рассчитать крафт Prisma →",
     "marketHelp": "Чем ниже float, тем меньше износ. Задай порог и отсортируй подходящие скины по float или цене.",
     "demoFilter": "Float ≤ 0,07",
     "demoFound": "Показано {n} / 4",
@@ -421,9 +425,12 @@ const translations = {
     else if(move)location.replace(current.hash);
     if(move)document.getElementById(current.hash.slice(1))?.scrollIntoView();
     const via=url.searchParams.get('via');
-    const source=['telegram','youtube','cs2directory','community'].includes(via)?via:null;
+    const source=['telegram','youtube','cs2directory','community','reddit'].includes(via)?via:null;
     for(const link of document.querySelectorAll('a[data-i18n="checkOwnFloat"],a[data-i18n="floatChecker"]')) {
       link.href=(lang==='ru'?'float-checker-ru.html':'float-checker.html')+(source?'?via='+source:'');
+    }
+    for(const link of document.querySelectorAll('a[data-i18n="tryPrisma"],a[data-i18n="prismaCalculator"]')) {
+      link.href=(lang==='ru'?'prisma-trade-up-ru.html':'prisma-trade-up.html')+(source?'?via='+source:'');
     }
     for(const link of document.querySelectorAll('a[href^="https://chromewebstore.google.com/detail/cs2-float-scanner/"]')) {
       if(!home && !link.dataset.placement)continue;

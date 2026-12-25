@@ -1,0 +1,126 @@
+.prisma .wrap {max-width:1112px}
+.prisma .actions {margin-right:0}
+.langs {display:flex;gap:2px}
+.langs a,.back {padding:12px 9px;font-size:14px;font-weight:580;color:var(--secondary)}
+.langs [aria-current],details a {color:var(--mint)}
+main {padding:clamp(28px,4vw,54px) 0 46px}
+.heading,.line,aside {display:flex;align-items:center;justify-content:space-between;gap:24px}
+.heading {position:relative;margin-bottom:30px}
+.heading h1 {font-size:clamp(37px,4.25vw,58px);font-weight:720;line-height:1.06;letter-spacing:-.05em}
+.heading img {width:clamp(115px,14vw,170px);height:auto;filter:drop-shadow(0 7px 24px #fcc25316);margin-right:3%}
+p {color:var(--secondary);font-size:15px;line-height:1.54;text-wrap:pretty;letter-spacing:-.012em}
+.heading p {font-size:clamp(16px,1.45vw,18px);max-width:650px;margin-top:14px}
+.board {display:grid;grid-template-columns:1fr 1.06fr;margin-bottom:23px;border:1px solid var(--line);background:var(--panel);border-radius:20px;overflow:hidden}
+.board>div,.limits {min-width:0;padding:clamp(20px,2.6vw,34px)}
+.entry {background:linear-gradient(160deg,#161d27,#141723);border-right:1px solid var(--line)}
+h2 {font-size:clamp(21px,2vw,26px);letter-spacing:-.035em;line-height:1.2}
+h3 {font-size:18px;letter-spacing:-.022em}
+.line {gap:9px}
+#reset,#desktop {padding:10px 0;min-height:44px;font-size:13px;color:var(--secondary);font-weight:530}
+#reset {margin:-6px 0;white-space:nowrap}
+.switch {display:flex;padding:4px;border-radius:11px;background:#080b12;margin:19px 0 12px}
+.switch button {flex:1;padding:8px 5px;min-height:41px;border-radius:8px;color:var(--secondary);font-size:14px;font-weight:560}
+.switch [aria-pressed="true"] {background:#252c3a;color:white;box-shadow:0 1px 3px #0004}
+.prisma input,.prisma textarea {width:100%;background:#0b0e15;border-radius:10px;border:1px solid #ffffff30;padding:11px 14px;font:17px/1.45 var(--mono);font-variant-numeric:tabular-nums;color:var(--white);cursor:text}
+.prisma #avg {font-size:24px;line-height:1.35;color:var(--mint)}
+.prisma textarea {resize:vertical;display:block;min-height:88px}
+.prisma input:focus,.prisma textarea:focus {outline:2px solid var(--mint);outline-offset:1px}
+.prisma [aria-invalid="true"] {border-color:#febf84}
+.hint {margin-top:8px;font-size:13px;line-height:1.5}
+#error,.warn {color:#ffca92;margin-top:12px}
+#comparison {margin:23px 0 0}
+#comparison>.hint {margin-top:5px}
+.compare {display:grid;grid-template-columns:1fr 1fr;margin-top:15px}
+.compare>div {min-width:0}
+.compare>div+div {padding-left:clamp(12px,1.9vw,24px);border-left:1px solid var(--line)}
+.compare b,.compare small,.compare strong,.compare span {display:block}
+.compare b {font-size:15px;font-weight:600;color:var(--white)}
+.compare small {font:14px/1.4 var(--mono);color:var(--secondary);margin-top:3px}
+.compare strong {font-size:clamp(22px,2.3vw,30px);font-weight:700;letter-spacing:-.045em;line-height:1.16;font-variant-numeric:tabular-nums;margin:11px 0 2px}
+.compare span {font-size:14px;font-weight:560}
+.fn {color:var(--mint)}
+.other {color:#ffcb83}
+.near {color:#b4c9ff}
+#copy {font-size:14px;margin-top:25px;width:100%;min-height:45px}
+#manual,#manual-store {margin-top:8px;font-size:14px}
+#info {margin:12px 0 10px;font-size:14px}
+table {width:100%;border-collapse:collapse}
+th,td {border-bottom:1px solid var(--line);text-align:left;padding:12px 0}
+thead th {color:var(--secondary);font-size:12px;font-weight:580}
+tbody th {font-size:14px;font-weight:560;letter-spacing:-.01em}
+td {font:15px/1.4 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td:not(:first-child),th:not(:first-child) {text-align:right;padding-left:7px}
+#slots td:nth-child(2) {color:var(--secondary);font-size:13px}
+#slots td:last-child {color:var(--mint);font-weight:600}
+#margin {margin-top:16px}
+details {border-bottom:1px solid var(--line)}
+summary {display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;min-height:60px;padding:12px 0;font-size:16px;font-weight:560;letter-spacing:-.017em;list-style:none}
+summary::-webkit-details-marker {display:none}
+summary::after {content:'+';font-weight:400;font-size:23px;color:var(--secondary)}
+details[open] summary::after {content:'−'}
+details[open] {padding-bottom:20px}
+details p {max-width:820px;margin-bottom:12px}
+details a {font-size:14px;display:inline-block;padding-block:8px}
+aside {padding:28px 0 0}
+aside h2 {font-size:22px}
+aside p {max-width:660px;margin-top:9px}
+.download {flex:none;width:225px;text-align:center}
+.download a {width:100%}
+@media(hover:hover) and (pointer:fine) {
+  .back:hover,.langs a:hover,#reset:hover,#desktop:hover,summary:hover {color:var(--mint)}
+  .switch button[aria-pressed=false]:hover {color:var(--white)}
+  details a:hover {text-decoration:underline}
+}
+@media(max-width:1120px) {
+  .prisma .wrap {width:92%}
+  #slots :is(td,th):nth-child(2) {display:none}
+}
+@media(max-width:890px) {
+  .prisma .wrap {max-width:670px}
+  .back {display:none}
+  .board {grid-template-columns:1fr}
+  .entry {border:0;border-bottom:1px solid var(--line)}
+  .compare strong {font-size:28px}
+  #slots :is(td,th):nth-child(2) {display:table-cell}
+  .heading img {margin-right:0}
+  aside {align-items:start;flex-direction:column;gap:16px}
+  .download {width:100%}
+}
+@media(max-width:570px) {
+  .prisma .wrap {width:calc(100% - 34px)}
+  .heading {margin-bottom:22px}
+  .heading h1 {font-size:34px}
+  .heading img {display:none}
+  .heading p {font-size:15px;margin-top:11px}
+  .langs a {font-size:13px;padding-inline:7px}
+  .board {border-radius:15px;margin-bottom:12px}
+  .board>div,.limits {padding:20px 16px}
+  .switch {margin-top:16px}
+  #slots :is(td,th):nth-child(2) {display:none}
+  .compare b,.compare span {font-size:13px}
+  .compare strong {font-size:clamp(20px,6vw,26px)}
+  .compare small,.hint {font-size:13px}
+  #outcomes th {font-size:12px}
+  #outcomes td {white-space:normal;font-size:13px}
+  #outcomes table {table-layout:fixed}
+  #outcomes th:first-child {width:35%}
+  #slots td:last-child {font-size:14px}
+  .switch button {font-size:13px}
+  #copy {margin-top:20px;padding-inline:7px}
+  summary {font-size:15px}
+}
+@media(max-width:380px) {
+  .prisma .wrap {width:calc(100% - 24px)}
+  .line h2 {font-size:18px}
+  .line {align-items:baseline}
+  .board>div,.limits {padding:16px 12px}
+  .langs a {padding-inline:6px}
+  .compare>div+div {padding-left:9px}
+  .compare b {font-size:12px}
+  #slots tbody th {font-size:13px}
+  #slots td:last-child,#outcomes td {font-size:12px}
+  #copy {font-size:13px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .prisma a,.prisma button {transition:none;transform:none}
+}
