@@ -208,13 +208,21 @@ details[open] .i-plus {transform:rotate(45deg)}
 .feature-details a {margin:0 0 20px 34px}
 .release-note {font-size:14px;color:var(--secondary);display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;text-wrap:pretty}
 .release-note .button {min-height:44px;font-size:14px;gap:8px;padding-inline:17px}
-.release-note .phone {display:none}
+.home .phone {display:none}
 @media(max-width:600px) {
+  .hero-actions [data-i18n="install"],.hero-actions [data-i18n="tryDemo"] {display:none}
+  .hero-actions .phone {display:inline}
+  .hero-copy .install-help {display:block;max-width:min(100%,340px);margin-top:14px;color:var(--secondary);font-size:13px;line-height:1.5;text-wrap:balance}
+  #hero-copy {display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding-inline:8px;font-weight:570;color:var(--mint);border-radius:8px}
+  #hero-copy .icon {width:16px;height:16px}
+  .hero-copy .install-help + .perks {margin-top:0}
   .release-note {flex-direction:column;align-items:stretch;text-align:center;gap:11px;font-size:13px;margin-top:16px}
   .release-note [data-i18n="install"] {display:none}
   .release-note .phone {display:inline-flex}
-  #release-manual {min-width:0;width:100%;font:inherit;font-size:16px;min-height:44px;padding:8px;color:var(--white);background:#0c1017;border-radius:8px;border:1px solid var(--line)}
+  #hero-manual,#release-manual {min-width:0;width:100%;font:inherit;font-size:16px;min-height:44px;padding:8px;color:var(--white);background:#0c1017;border-radius:8px;border:1px solid var(--line)}
+  #hero-manual {margin-bottom:12px}
 }
+@media (hover:hover) and (pointer:fine) {#hero-copy:hover {text-decoration:underline;text-underline-offset:3px}}
 #community {border-block:1px solid var(--line);background:linear-gradient(99deg,#101f20,#10131b 78%)}
 .community-row {padding-block:36px;gap:22px}
 .community-row>.i-plane {width:34px;height:34px;color:var(--mint)}
@@ -258,10 +266,10 @@ details[open] .i-plus {transform:rotate(45deg)}
 .prose a {color:var(--mint);text-decoration:underline;text-underline-offset:4px}
 .prose strong {color:var(--white)}
 .prose .badge {line-height:1.4}
-.latest .release-index {display:flex;gap:4px 20px;flex-wrap:wrap;margin-top:18px;padding-block:12px;border-block:1px solid var(--line)}
+.release-details .release-index {display:flex;gap:4px 20px;flex-wrap:wrap;margin-top:18px;padding-block:12px;border-block:1px solid var(--line)}
 .release-index a {font-size:14px;font-weight:550;text-decoration:none;padding-block:5px}
-.latest h3 {margin-top:28px;color:var(--white);font-size:21px;letter-spacing:-.02em}
-.latest .explore-release {margin-top:26px}
+.release-details h3 {margin-top:28px;color:var(--white);font-size:21px;letter-spacing:-.02em}
+.release-details .explore-release {margin-top:26px}
 .latest [data-i18n=releaseStatus] {font-size:14px;color:var(--muted)}
 .prose summary {font-weight:590}
 .prose summary:before {content:"+";margin-right:12px;color:var(--mint)}
@@ -445,7 +453,7 @@ body:not(.home) .footer {border-top:1px solid var(--line)}
   .nav .brand {font-size:14px;gap:6px}
   .nav .brand img {width:25px;height:25px}
   .actions {gap:3px}
-  .hero-actions .watch {min-height:38px;background:none;border:none}
+  .hero-actions .watch {min-height:44px;background:none;border:none}
   .hero-actions .button {font-size:14px}
   .hero .perks span:last-child,.hero .perks i:last-of-type {display:none}
   .modes button {font-size:10px}

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b10">
-  <title>CS2 Float Scanner 1.16.0 — CS2 inventory, trades and Steam Market tools</title>
+  <title>CS2 Float Scanner — CS2 inventory, trades and Steam Market tools</title>
   <link rel="canonical" href="https://cs2floatscanner.github.io/">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="alternate icon" href="icon48.png">
@@ -20,9 +20,9 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CS2 Float Scanner showing float and pattern seed on a Neon Rider skin">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="site.css?v=16-prisma">
-  <script defer src="site.js?v=16-prisma"></script>
-  <script defer src="site-demo.js?v=16-live"></script>
+  <link rel="stylesheet" href="site.css?v=17-lang">
+  <script defer src="site.js?v=17-lang"></script>
+  <script defer src="site-demo.js?v=17-lang"></script>
 </head>
 <body class="home">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -51,12 +51,20 @@
     <section class="hero" id="inspect">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow"><svg class="icon i-steam " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .8A11.2 11.2 0 0 0 .85 11l6.1 2.55c.48-.31 1.07-.5 1.7-.5h.18l2.74-4.02v-.06a4.4 4.4 0 1 1 4.4 4.4h-.1l-3.98 2.84v.15a3.23 3.23 0 0 1-6.42.45L1.1 15A11.2 11.2 0 1 0 12 .8ZM7.02 18.13a2.4 2.4 0 1 0 1.02-4.12l1.65.68a1.76 1.76 0 1 1-1.35 3.25l-1.88-.77c.13.39.32.71.56.96ZM13 9a2.94 2.94 0 1 0 5.88 0A2.94 2.94 0 0 0 13 9Zm.69 0a2.25 2.25 0 1 1 4.5 0 2.25 2.25 0 0 1-4.5 0Z"/></svg><span data-i18n="heroKicker">Chrome extension for Steam</span><a class="release-jump" href="#update"><span data-i18n="releaseJump">What’s new in 1.16</span><svg class="icon i-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+          <div class="eyebrow"><svg class="icon i-steam " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .8A11.2 11.2 0 0 0 .85 11l6.1 2.55c.48-.31 1.07-.5 1.7-.5h.18l2.74-4.02v-.06a4.4 4.4 0 1 1 4.4 4.4h-.1l-3.98 2.84v.15a3.23 3.23 0 0 1-6.42.45L1.1 15A11.2 11.2 0 1 0 12 .8ZM7.02 18.13a2.4 2.4 0 1 0 1.02-4.12l1.65.68a1.76 1.76 0 1 1-1.35 3.25l-1.88-.77c.13.39.32.71.56.96ZM13 9a2.94 2.94 0 1 0 5.88 0A2.94 2.94 0 0 0 13 9Zm.69 0a2.25 2.25 0 1 1 4.5 0 2.25 2.25 0 0 1-4.5 0Z"/></svg><span data-i18n="heroKicker">Chrome extension for Steam</span><a class="release-jump" href="#update"><span data-i18n="releaseJump">Tool examples</span><svg class="icon i-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
           <h1><span data-i18n="heroTitle">CS2 skins,</span> <span class="accent" data-i18n="heroAccent">in detail.</span></h1>
           <p class="intro" data-i18n="heroText">Spot low floats and rare patterns on Steam. Compare offers, manage Storage Units and track what you keep after fees.</p>
           <div class="hero-actions">
-            <a class="button primary" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><svg class="icon i-chrome " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.4"/><path d="M12 7.6h9m-13 6.3L3.6 6.6m12.2 7.6-4.3 7.6"/></svg><span data-i18n="install">Add to Chrome</span></a>
-            <a class="button watch" href="#demo"><svg class="icon i-play " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 4.9c0-1 1.13-1.62 1.98-1.1l11.5 7.08a1.32 1.32 0 0 1 0 2.24L7.98 20.2A1.3 1.3 0 0 1 6 19.1z"/></svg><span data-i18n="tryDemo">Try the demo</span></a>
+            <a class="button primary" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><svg class="icon i-chrome " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.4"/><path d="M12 7.6h9m-13 6.3L3.6 6.6m12.2 7.6-4.3 7.6"/></svg><span data-i18n="install">Add to Chrome</span><span class="phone" data-i18n="store">Chrome Web Store</span></a>
+            <a class="button watch" href="#demo"><svg class="icon i-play " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 4.9c0-1 1.13-1.62 1.98-1.1l11.5 7.08a1.32 1.32 0 0 1 0 2.24L7.98 20.2A1.3 1.3 0 0 1 6 19.1z"/></svg><span data-i18n="tryDemo">Try the demo</span><span class="phone" data-i18n="demoShort">Demo</span></a>
+          </div>
+          <div class="install-help phone">
+            <p data-i18n="phoneInstall">Sign in to Chrome, tap “Add to Desktop” and confirm on your computer.</p>
+            <button type="button" id="hero-copy" hidden>
+              <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>
+              <span aria-live="polite" data-i18n="copyForDesktop">Copy link for desktop</span>
+            </button>
+            <input id="hero-manual" type="text" readonly hidden data-label="copyForDesktop" aria-label="Copy link for desktop">
           </div>
           <div class="perks"><svg class="icon i-check " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><span data-i18n="free">Free</span><i></i><span data-i18n="languages">10 languages</span><i></i><span data-i18n="noSignup">No scanner account needed</span></div>
         </div>
@@ -198,11 +206,11 @@
     </section>
     <section id="update" class="wrap release" aria-labelledby="release-title">
       <div class="feature-intro">
-        <h2 id="release-title" data-i18n="releaseTitle">What’s new in 1.16.0</h2>
-        <a href="changelog.html#release-1-16-en" data-release-link><span data-i18n="fullUpdate">Full changelog</span><svg class="icon i-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <h2 id="release-title" data-i18n="releaseTitle">Try the tools</h2>
+        <a href="changelog.html#release-1-17-en" data-release-link><span data-i18n="fullUpdate">Full changelog</span><svg class="icon i-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </div>
       <div class="release-layout">
-        <div class="release-topics" role="group" data-label="releaseTools" aria-label="Explore version 1.16.0">
+        <div class="release-topics" role="group" data-label="releaseTools" aria-label="Choose a tool to preview">
           <button type="button" data-topic="profit" id="topic-profit" aria-pressed="true" aria-controls="example-profit"><svg class="icon i-profit" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M4 15l6-6 4 3 6-8m-6 0h6v6"/></svg><span data-i18n="topicProfit">Profit targets</span><svg class="icon i-next" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
           <button type="button" data-topic="sale" id="topic-sale" aria-pressed="false" aria-controls="example-sale"><svg class="icon i-sale" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h8l10 10-8 8L3 11V8Zm5-1h.1M6 18l3 3"/></svg><span data-i18n="topicSale">Bulk listings</span><svg class="icon i-next" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
           <button type="button" data-topic="trade" id="topic-trade" aria-pressed="false" aria-controls="example-trade"><svg class="icon i-trade" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-4-4 4 4-4 4m5 6H4m4 4-4-4 4-4"/></svg><span data-i18n="topicTrade">Trade analysis</span><svg class="icon i-next" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
@@ -211,7 +219,7 @@
           <button type="button" data-topic="storage" id="topic-storage" aria-pressed="false" aria-controls="example-storage"><svg class="icon i-storage" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.7 7.2V17L12 22l9.3-5V7.2L12 2ZM2.7 7.2 12 12.4l9.3-5.2M12 12.4V22M7.5 4.5 17 9.6v3.2"/></svg><span data-i18n="topicStorage">Storage & trade-ups</span><svg class="icon i-next" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
         </div>
         <div class="release-showcase">
-          <div class="release-meta"><span data-i18n="releaseVersion">Version 1.16.0</span><span data-i18n="demoNote">Sample data</span></div>
+          <div class="release-meta"><span data-i18n="releaseVersion">Version 1.17.0</span><span data-i18n="demoNote">Sample data</span></div>
           <div class="release-example" id="example-profit" role="group" aria-labelledby="topic-profit">
             <h3 data-i18n="profitHeading">What price covers your costs?</h3>
             <p data-i18n="profitStory">Move the slider to see the buyer price for your target. This example adds Steam and CS2 fees of 5% and 10% to your proceeds. In Portfolio you can import purchases and set profit alerts.</p>
@@ -273,9 +281,9 @@
             </div>
           </div>
           <div class="release-note">
-            <span data-i18n="releaseStatus">CS2 Float Scanner 1.16.0 is free for desktop Chrome.</span>
+            <span data-i18n="releaseStatus">CS2 Float Scanner is free for desktop Chrome.</span>
             <a class="button primary" data-placement="release_profit" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><span data-i18n="install">Add to Chrome</span><span class="phone" data-i18n="store">Chrome Web Store</span> <span aria-hidden="true">↗</span></a>
-            <button type="button" id="release-copy" class="button phone" aria-live="polite" data-i18n="copyForDesktop">Copy link for desktop</button>
+            <button type="button" id="release-copy" class="button phone" aria-live="polite" data-i18n="copyForDesktop" hidden>Copy link for desktop</button>
             <input id="release-manual" class="phone" type="text" readonly hidden data-label="copyForDesktop" aria-label="Copy link for desktop">
           </div>
         </div>

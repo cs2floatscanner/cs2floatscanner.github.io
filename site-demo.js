@@ -176,34 +176,43 @@
 
   const topics=all('[data-topic]');
   const releaseInstall=document.querySelector('.release-note a[data-placement]');
-  const copyLink=$('release-copy'),manualLink=$('release-manual');
-  let releaseTimer;
-  function resetCopy(){
-    clearTimeout(releaseTimer);
-    manualLink.hidden=true;
-    copyLink.textContent=translations[document.documentElement.lang].copyForDesktop;
-  }
-  copyLink.onclick=async()=>{
-    const original=releaseInstall.href;
-    const target=new URL(original);
-    target.searchParams.set('utm_campaign',target.searchParams.get('utm_campaign')+'_desktop');
-    resetCopy();
-    try {
-      await navigator.clipboard.writeText(target.href);
-      if(original!==releaseInstall.href)return;
-      copyLink.textContent=words.linkCopied;
-      releaseTimer=setTimeout(resetCopy,1800);
-    } catch {
-      if(original!==releaseInstall.href)return;
-      manualLink.value=target.href;
-      manualLink.hidden=false;
-      manualLink.focus();
-      manualLink.select();
+  function bindDesktopLink(id,install){
+    const button=$(id+'-copy'),manual=$(id+'-manual');
+    const label=button.querySelector('[data-i18n]')||button;
+    let timer,attempt=0;
+    function reset(){
+      attempt++;
+      clearTimeout(timer);
+      manual.hidden=true;
+      manual.value='';
+      label.textContent=translations[document.documentElement.lang].copyForDesktop;
     }
-  };
+    button.hidden=false;
+    button.onclick=async()=>{
+      reset();
+      const current=attempt;
+      const target=new URL(install.href);
+      target.searchParams.set('utm_campaign',target.searchParams.get('utm_campaign')+'_desktop');
+      try {
+        await navigator.clipboard.writeText(target.href);
+        if(current!==attempt)return;
+        label.textContent=id==='hero'?words.linkReady:words.linkCopied;
+        timer=setTimeout(reset,3500);
+      } catch {
+        if(current!==attempt)return;
+        manual.value=target.href;
+        manual.hidden=false;
+        manual.focus();
+        manual.select();
+      }
+    };
+    return reset;
+  }
+  const resetHero=bindDesktopLink('hero',document.querySelector('.hero-actions .primary'));
+  const resetRelease=bindDesktopLink('release',releaseInstall);
   function showExample(button,interactive=true){
     if(button.getAttribute('aria-pressed')==='true')return;
-    resetCopy();
+    resetRelease();
     for(const topic of topics){
       const active=topic===button;
       topic.setAttribute('aria-pressed',String(active));
@@ -250,10 +259,11 @@
   function render(){
     const lang=document.documentElement.lang;
     words=translations[lang];
-    resetCopy();
+    resetHero();
+    resetRelease();
     currency=new Intl.NumberFormat(lang==='ru'?'ru-RU':'en-US',{style:'currency',currency:'USD'});
     const release=document.querySelector('[data-release-link]');
-    release.hash='release-1-16-'+lang;
+    release.hash='release-1-17-'+lang;
     for(const value of all('[data-usd-cents]'))value.textContent=usd(Number(value.dataset.usdCents));
     const uah=new Intl.NumberFormat(lang,{minimumFractionDigits:2,maximumFractionDigits:2});
     $('range-prices').textContent=uah.format(25.49)+' – '+uah.format(43.12)+' ₴';

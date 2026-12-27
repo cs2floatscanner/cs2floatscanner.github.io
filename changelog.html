@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b10">
-  <title>CS2 Float Scanner 1.16.0 — Changelog</title>
-  <meta name="description" content="Explore CS2 Float Scanner 1.16.0. Review Steam trades, protect valuable items, list duplicates, follow Market Pulse and track profit after fees.">
+  <title>CS2 Float Scanner — Changelog</title>
+  <meta name="description" content="See what changed in CS2 Float Scanner. Version 1.17.0 brings the Chrome extension summary and toolbar tooltip to ten languages.">
   <link rel="canonical" href="https://cs2floatscanner.github.io/changelog.html">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="alternate icon" href="icon48.png">
   <link rel="preload" href="assets/fonts/Inter-variable.ttf" as="font" type="font/ttf" crossorigin>
 
-  <link rel="stylesheet" href="site.css?v=16-live">
-  <script defer src="site.js?v=16-live"></script>
+  <link rel="stylesheet" href="site.css?v=17-lang">
+  <script defer src="site.js?v=17-lang"></script>
 </head>
 <body class="history">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -32,7 +32,7 @@
           <button type="button" data-language="en" aria-pressed="true" aria-label="English" lang="en">EN</button><span aria-hidden="true">/</span>
           <button type="button" data-language="ru" aria-pressed="false" aria-label="Русский" lang="ru">RU</button>
         </div>
-        <a class="button quiet nav-install" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><svg class="icon i-chrome " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.4"/><path d="M12 7.6h9m-13 6.3L3.6 6.6m12.2 7.6-4.3 7.6"/></svg><span data-i18n="shortInstall">Install</span></a>
+        <a class="button quiet nav-install" data-placement="changelog_nav" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer"><svg class="icon i-chrome " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.4"/><path d="M12 7.6h9m-13 6.3L3.6 6.6m12.2 7.6-4.3 7.6"/></svg><span data-i18n="shortInstall">Install</span></a>
         <button class="hamburger" type="button" data-label="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg class="icon i-menu " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg class="icon i-close " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
       </div>
     </div>
@@ -42,12 +42,13 @@
       <a href="./"><svg class="icon i-arrow " aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg><span data-i18n="back">Back to the scanner</span></a>
       <h1 data-i18n="changesTitle">What’s new</h1>
 
-      <p class="updated" data-i18n="releaseDate">Released December 25, 2026 · version 1.16.0</p>
+      <p class="updated" data-i18n="releaseDate">Current version · 1.17.0</p>
     </div>
     <nav class="contents" data-label="contents">
       <details open>
         <summary><strong data-i18n="contents">On this page</strong></summary>
         <div data-language-content="en" lang="en">
+          <a href="#release-1-17-en">1.17.0</a>
           <a href="#release-1-16-en">1.16.0</a>
           <a href="#release-1-15-en">1.15.0</a>
           <a href="#release-1-14-en">1.14.0</a>
@@ -58,6 +59,7 @@
           <a href="#release-1-9-en">1.9.0</a>
         </div>
         <div data-language-content="ru" lang="ru" hidden>
+          <a href="#release-1-17-ru">1.17.0</a>
           <a href="#release-1-16-ru">1.16.0</a>
           <a href="#release-1-15-ru">1.15.0</a>
           <a href="#release-1-14-ru">1.14.0</a>
@@ -70,8 +72,14 @@
       </details>
     </nav>
     <div class="prose">
-        <section class="latest" id="release-1-16-en" data-language-content="en" lang="en">
+        <section class="latest" id="release-1-17-en" data-language-content="en" lang="en">
           <span class="badge">Available in Chrome Web Store</span>
+          <h2>1.17.0 — Extension details in 10 languages</h2>
+          <p>Chrome now shows the extension summary and toolbar tooltip in English, Russian, Ukrainian, German, French, Spanish, Brazilian Portuguese, Polish, Turkish and Simplified Chinese.</p>
+          <p>The scanner keeps your saved language. You can also let it follow Steam’s language. This update adds no permissions and leaves your saved data unchanged.</p>
+          <p><span data-i18n="releaseStatus">CS2 Float Scanner is free for desktop Chrome.</span> <a data-placement="changelog_117" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer">Add to Chrome ↗</a></p>
+        </section>
+        <section class="release-details" id="release-1-16-en" data-language-content="en" lang="en">
           <h2>1.16.0 — listings, trades and portfolio</h2>
           <p>The new extension menu shows your last portfolio valuation, Radar targets and a Market Pulse summary. Jump straight to a tool or hide personal figures.</p>
           <nav class="release-index" aria-label="Topics in 1.16.0">
@@ -120,7 +128,6 @@
             <li><strong>Loading and item names.</strong> The catalog includes new items. Fixes address long lists of active sales and the availability of Technical Analysis and Deep Orders when a listing first opens.</li>
           </ul>
           <p class="explore-release"><a href="./#update">Explore the interactive examples →</a></p>
-          <p><span data-i18n="releaseStatus">CS2 Float Scanner 1.16.0 is free for desktop Chrome.</span> <a data-placement="changelog_116" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer">Add to Chrome ↗</a></p>
         </section>
         <section id="release-1-15-en" data-language-content="en" lang="en">
           <h2>1.15.0 — Portfolio and price alerts</h2>
@@ -195,8 +202,14 @@
             <li>Telegram channel and community chat for updates, questions and feature requests.</li>
           </ul>
         </section>
-        <section class="latest" id="release-1-16-ru" data-language-content="ru" lang="ru" hidden>
+        <section class="latest" id="release-1-17-ru" data-language-content="ru" lang="ru" hidden>
           <span class="badge">Доступно в Chrome Web Store</span>
+          <h2>1.17.0 — Описание и подсказка на 10 языках</h2>
+          <p>Краткое описание расширения и подсказка на панели Chrome теперь доступны на английском, русском, украинском, немецком, французском, испанском, бразильском португальском, польском, турецком и упрощённом китайском.</p>
+          <p>Сканер сохраняет выбранный вами язык. Можно также использовать язык Steam. Обновление не добавляет разрешений и не меняет сохранённые данные.</p>
+          <p><span data-i18n="releaseStatus">CS2 Float Scanner доступен бесплатно в Chrome на компьютере.</span> <a data-placement="changelog_117" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer">Добавить в Chrome ↗</a></p>
+        </section>
+        <section class="release-details" id="release-1-16-ru" data-language-content="ru" lang="ru" hidden>
           <h2>1.16.0 — продажи, обмены и портфель</h2>
           <p>В новом главном меню видны последняя оценка портфеля, цели радара и сводка «Пульса рынка». Отсюда можно перейти к нужному инструменту или скрыть личные данные.</p>
           <nav class="release-index" aria-label="Темы версии 1.16.0">
@@ -245,7 +258,6 @@
             <li><strong>Загрузка данных.</strong> Обновлён каталог новых предметов. Исправлены загрузка длинных списков лотов и доступность кнопок «Технический анализ» и «Глубокие ордера» при первом открытии страницы.</li>
           </ul>
           <p class="explore-release"><a href="./#update">Посмотреть примеры на сайте →</a></p>
-          <p><span data-i18n="releaseStatus">CS2 Float Scanner 1.16.0 доступен бесплатно в Chrome на компьютере.</span> <a data-placement="changelog_116" href="https://chromewebstore.google.com/detail/cs2-float-scanner/klnnekdaeiiakpipgkdhllhpbnllieig" target="_blank" rel="noopener noreferrer">Добавить в Chrome ↗</a></p>
         </section>
         <section id="release-1-15-ru" data-language-content="ru" lang="ru" hidden>
           <h2>1.15.0 — Портфель и уведомления о ценах</h2>
